@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img" aria-labelledby="t d">
+  <title id="t">EXOMIND proposed system data flow</title>
+  <desc id="d">Concept diagram of the nine EXOMIND subsystems with directional arrows labelled by data class. Not implemented.</desc>
+  <defs>
+    <marker id="a-audio" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#6FA8FF"/></marker>
+    <marker id="a-cmd" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#4C8DFF"/></marker>
+    <marker id="a-auth" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#F5A524"/></marker>
+    <marker id="a-exec" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C8CFF"/></marker>
+    <marker id="a-res" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#3DDC97"/></marker>
+    <marker id="a-deny" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#E5484D"/></marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="760" rx="16" fill="#0E1116" stroke="#232A33" stroke-width="1"/>
+
+  <text x="48" y="62" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="0.09em" fill="#E8ECEF">EXOMIND / PROPOSED SYSTEM DATA FLOW</text>
+  <text x="48" y="86" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA4AE">Concept architecture, version 0.1.0. Arrows are labelled by data class. Nothing in this diagram is implemented.</text>
+
+  <!-- subsystem nodes -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="70" y="130" width="200" height="80" rx="10" fill="#151A21" stroke="#2A323C" stroke-width="1.5"/>
+    <text x="86" y="164" font-size="13.5" font-weight="600" fill="#E8ECEF">Pocket Interface</text>
+    <text x="86" y="184" font-size="10.5" fill="#9AA4AE">EX-01 hardware input</text>
+
+    <rect x="340" y="130" width="200" height="80" rx="10" fill="#151A21" stroke="#2A323C" stroke-width="1.5"/>
+    <text x="356" y="164" font-size="13.5" font-weight="600" fill="#E8ECEF">Mobile Bridge</text>
+    <text x="356" y="184" font-size="10.5" fill="#9AA4AE">phone companion</text>
+
+    <rect x="1130" y="130" width="200" height="80" rx="10" fill="#151A21" stroke="#2A323C" stroke-width="1.5"/>
+    <text x="1146" y="164" font-size="13.5" font-weight="600" fill="#E8ECEF">Control Center</text>
+    <text x="1146" y="184" font-size="10.5" fill="#9AA4AE">display and approval UI</text>
+
+    <rect x="70" y="320" width="200" height="80" rx="10" fill="#151A21" stroke="#2A323C" stroke-width="1.5"/>
+    <text x="86" y="354" font-size="13.5" font-weight="600" fill="#E8ECEF">Memory</text>
+    <text x="86" y="374" font-size="10.5" fill="#9AA4AE">context and history</text>
+
+    <rect x="560" y="290" width="260" height="130" rx="12" fill="#141A22" stroke="#4C8DFF" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="578" y="326" font-size="14.5" font-weight="600" fill="#E8ECEF">EXOMIND Core</text>
+    <text x="578" y="347" font-size="10.5" fill="#9AA4AE">objective, plan, coordination</text>
+    <text x="578" y="365" font-size="10.5" fill="#9AA4AE">holds no user credentials</text>
+    <text x="578" y="398" font-size="10" fill="#6FA8FF">ceiling: proposes, never executes</text>
+
+    <rect x="1130" y="320" width="200" height="80" rx="10" fill="#151A21" stroke="#F5A524" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="1146" y="354" font-size="13.5" font-weight="600" fill="#E8ECEF">Sentinel</text>
+    <text x="1146" y="374" font-size="10.5" fill="#9AA4AE">policy, grants, audit</text>
+
+    <rect x="70" y="520" width="200" height="90" rx="10" fill="#151A21" stroke="#2A323C" stroke-width="1.5"/>
+    <text x="86" y="554" font-size="13.5" font-weight="600" fill="#E8ECEF">Desktop Agent</text>
+    <text x="86" y="574" font-size="10.5" fill="#9AA4AE">authorized local actions</text>
+    <text x="86" y="590" font-size="10.5" fill="#9AA4AE">typed capabilities only</text>
+
+    <rect x="560" y="520" width="260" height="90" rx="10" fill="#151A21" stroke="#7C8CFF" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="578" y="554" font-size="13.5" font-weight="600" fill="#E8ECEF">Executor</text>
+    <text x="578" y="574" font-size="10.5" fill="#9AA4AE">isolated workers, retries,</text>
+    <text x="578" y="590" font-size="10.5" fill="#9AA4AE">verification, cancellation</text>
+
+    <rect x="1130" y="520" width="200" height="90" rx="10" fill="#151A21" stroke="#2A323C" stroke-width="1.5"/>
+    <text x="1146" y="554" font-size="13.5" font-weight="600" fill="#E8ECEF">Connect</text>
+    <text x="1146" y="574" font-size="10.5" fill="#9AA4AE">external APIs and</text>
+    <text x="1146" y="590" font-size="10.5" fill="#9AA4AE">MCP-compatible tools</text>
+  </g>
+
+  <!-- flows -->
+  <g fill="none" stroke-width="1.6" font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <path d="M270,170 L332,170" stroke="#6FA8FF" marker-end="url(#a-audio)"/>
+    <path d="M540,175 L620,286" stroke="#4C8DFF" marker-end="url(#a-cmd)"/>
+
+    <path d="M560,340 L278,340" stroke="#4C8DFF" marker-end="url(#a-cmd)"/>
+    <path d="M270,376 L554,376" stroke="#3DDC97" marker-end="url(#a-res)"/>
+
+    <path d="M820,340 L1122,340" stroke="#F5A524" marker-end="url(#a-auth)"/>
+    <path d="M1128,376 L826,376" stroke="#F5A524" stroke-dasharray="6 5" marker-end="url(#a-auth)"/>
+
+    <path d="M690,420 L690,512" stroke="#7C8CFF" marker-end="url(#a-exec)"/>
+
+    <path d="M560,556 L278,556" stroke="#7C8CFF" marker-end="url(#a-exec)"/>
+    <path d="M270,590 L554,590" stroke="#3DDC97" marker-end="url(#a-res)"/>
+
+    <path d="M820,556 L1122,556" stroke="#7C8CFF" marker-end="url(#a-exec)"/>
+    <path d="M1130,590 L826,590" stroke="#3DDC97" marker-end="url(#a-res)"/>
+
+    <path d="M800,290 L1160,211" stroke="#3DDC97" marker-end="url(#a-res)"/>
+    <path d="M1230,208 L1230,318" stroke="#F5A524" stroke-dasharray="6 5" marker-end="url(#a-auth)"/>
+    <path d="M1150,392 L838,548" stroke="#E5484D" stroke-dasharray="5 5" marker-end="url(#a-deny)"/>
+  </g>
+
+  <!-- flow labels -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5">
+    <text x="276" y="162" fill="#6FA8FF">audio</text>
+    <text x="524" y="246" fill="#4C8DFF" text-anchor="end">command</text>
+    <text x="410" y="332" fill="#4C8DFF" text-anchor="middle">recall</text>
+    <text x="410" y="394" fill="#3DDC97" text-anchor="middle">context</text>
+    <text x="968" y="332" fill="#F5A524" text-anchor="middle">action digest</text>
+    <text x="968" y="394" fill="#F5A524" text-anchor="middle">policy + grant</text>
+    <text x="702" y="472" fill="#7C8CFF">task graph</text>
+    <text x="410" y="548" fill="#7C8CFF" text-anchor="middle">capability call</text>
+    <text x="410" y="608" fill="#3DDC97" text-anchor="middle">evidence</text>
+    <text x="968" y="548" fill="#7C8CFF" text-anchor="middle">tool call</text>
+    <text x="968" y="608" fill="#3DDC97" text-anchor="middle">result</text>
+    <text x="988" y="240" fill="#3DDC97" text-anchor="middle">status</text>
+    <text x="1242" y="268" fill="#F5A524">approve</text>
+    <text x="1046" y="470" fill="#E5484D" text-anchor="start">revoke / stop</text>
+  </g>
+
+  <!-- legend -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11">
+    <line x1="48" y1="668" x2="1310" y2="668" stroke="#232A33" stroke-width="1"/>
+    <text x="48" y="700" font-size="10.5" letter-spacing="0.12em" fill="#9AA4AE">DATA CLASS</text>
+    <line x1="150" y1="696" x2="182" y2="696" stroke="#6FA8FF" stroke-width="2"/>
+    <text x="190" y="700" fill="#C9D2DA">audio</text>
+    <line x1="262" y1="696" x2="294" y2="696" stroke="#4C8DFF" stroke-width="2"/>
+    <text x="302" y="700" fill="#C9D2DA">command</text>
+    <line x1="392" y1="696" x2="424" y2="696" stroke="#F5A524" stroke-width="2"/>
+    <text x="432" y="700" fill="#C9D2DA">authorization</text>
+    <line x1="546" y1="696" x2="578" y2="696" stroke="#7C8CFF" stroke-width="2"/>
+    <text x="586" y="700" fill="#C9D2DA">execution</text>
+    <line x1="684" y1="696" x2="716" y2="696" stroke="#3DDC97" stroke-width="2"/>
+    <text x="724" y="700" fill="#C9D2DA">result</text>
+    <line x1="796" y1="696" x2="828" y2="696" stroke="#E5484D" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="836" y="700" fill="#C9D2DA">control</text>
+    <text x="1310" y="700" text-anchor="end" fill="#7F8994">dashed = policy, grant, and stop paths</text>
+  </g>
+</svg>

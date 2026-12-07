@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you refer to this project in written work, please cite it using this metadata."
+title: "EXOMIND: A Non-Invasive Portable Personal Intelligence System (Founding Concept)"
+abstract: >-
+  Founding documentation for EXOMIND, an independent research project proposing a
+  non-invasive portable personal intelligence system: a key-fob-sized voice
+  interface paired with a distributed software stack for objective understanding,
+  planning, scoped authorization, isolated execution, verification and
+  user-controlled personal memory. This release contains documentation and original
+  vector technical illustrations only. No software or hardware implementation exists,
+  and no capability described in the documentation has been tested or measured.
+authors:
+  - family-names: Widner
+    given-names: Parker
+    affiliation: "Independent research project"
+version: 0.1.0
+date-released: 2026-12-07
+type: report
+keywords:
+  - artificial intelligence
+  - ai agents
+  - autonomous agents
+  - human-computer interaction
+  - wearable computing
+  - personal computing
+  - embedded systems
+  - personal assistant
+  - research project
+  - permission model
+repository-code: "https://github.com/prkerthedripper/Exolink"
+url: "https://github.com/prkerthedripper/Exolink"
+commit: "documentation release v0.1.0-concept"

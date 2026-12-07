@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Proposed personal finance workflow: request, read-only aggregation, categorize, detect subscriptions, summarize, deliver, with transfers shown as prohibited">
+  <defs>
+    <marker id="ch" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4C8DFF"/>
+    </marker>
+    <marker id="chg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3DDC97"/>
+    </marker>
+    <marker id="chr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E5484D"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="40" y="46" fill="#E8ECEF" font-size="18" letter-spacing="0.04em" font-weight="600">PERSONAL FINANCE — READ-ONLY SPENDING SUMMARY</text>
+    <text x="40" y="72" fill="#9AA4AE" font-size="12.5" letter-spacing="0.02em">Objective: "How much have I spent this month, and what am I subscribed to?"</text>
+
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="40" y="126" width="150" height="104" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="115" y="168" fill="#E8ECEF">Request</text>
+      <text x="115" y="188" fill="#9AA4AE" font-size="10.5" font-weight="400">push to talk</text>
+
+      <rect x="230" y="126" width="150" height="104" rx="12" fill="#151A21" stroke="#3DDC97"/>
+      <text x="305" y="162" fill="#E8ECEF">Aggregate</text>
+      <text x="305" y="180" fill="#9AA4AE" font-size="10.5" font-weight="400">read-only · L0</text>
+      <text x="305" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">licensed provider</text>
+
+      <rect x="420" y="126" width="150" height="104" rx="12" fill="#151A21" stroke="#4C8DFF"/>
+      <text x="495" y="162" fill="#E8ECEF">Categorize</text>
+      <text x="495" y="180" fill="#9AA4AE" font-size="10.5" font-weight="400">local processing</text>
+      <text x="495" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">L1 proposals</text>
+
+      <rect x="610" y="126" width="150" height="104" rx="12" fill="#151A21" stroke="#4C8DFF"/>
+      <text x="685" y="162" fill="#E8ECEF">Detect</text>
+      <text x="685" y="180" fill="#9AA4AE" font-size="10.5" font-weight="400">recurring charges</text>
+      <text x="685" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">12-month window</text>
+
+      <rect x="800" y="126" width="150" height="104" rx="12" fill="#151A21" stroke="#7C8CFF"/>
+      <text x="875" y="162" fill="#E8ECEF">Summarize</text>
+      <text x="875" y="180" fill="#9AA4AE" font-size="10.5" font-weight="400">tables + totals</text>
+      <text x="875" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">no advice</text>
+
+      <rect x="990" y="126" width="150" height="104" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="1065" y="168" fill="#E8ECEF">Deliver</text>
+      <text x="1065" y="188" fill="#9AA4AE" font-size="10.5" font-weight="400">spoken + dashboard</text>
+
+      <rect x="800" y="286" width="200" height="66" rx="12" fill="#1A1214" stroke="#E5484D" stroke-dasharray="5 4"/>
+      <text x="900" y="314" fill="#E5484D">Transfer / purchase</text>
+      <text x="900" y="332" fill="#9AA4AE" font-size="10.5" font-weight="400">Level 3 · prohibited by default</text>
+    </g>
+
+    <g stroke="#4C8DFF" stroke-width="1.5">
+      <line x1="192" y1="178" x2="226" y2="178" marker-end="url(#ch)"/>
+      <line x1="382" y1="178" x2="416" y2="178" marker-end="url(#ch)"/>
+      <line x1="572" y1="178" x2="606" y2="178" marker-end="url(#ch)"/>
+      <line x1="762" y1="178" x2="796" y2="178" marker-end="url(#ch)"/>
+    </g>
+    <line x1="952" y1="178" x2="986" y2="178" stroke="#3DDC97" stroke-width="1.5" marker-end="url(#chg)"/>
+    <line x1="875" y1="232" x2="888" y2="282" stroke="#E5484D" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#chr)"/>
+
+    <g fill="#9AA4AE" font-size="10" text-anchor="middle">
+      <text x="205" y="168">intent</text>
+      <text x="395" y="168">transactions</text>
+      <text x="585" y="168">labeled</text>
+      <text x="775" y="168">findings</text>
+      <text x="965" y="168">summary</text>
+    </g>
+    <text x="948" y="266" fill="#E5484D" font-size="10" text-anchor="middle">blocked</text>
+
+    <g font-size="10.5" fill="#9AA4AE">
+      <text x="40" y="292">No banking credential is ever stored in memory or in a prompt. Access is delegated to an aggregation provider under a token with read-only scope, and the token is held by Sentinel, not by the model.</text>
+      <text x="40" y="312">Transfers, payments, and trades are not a feature of this system. If such a capability were ever considered, it would require Level 3 step-up authentication and would still be refused for a voice-only channel.</text>
+    </g>
+
+    <line x1="40" y1="352" x2="1160" y2="352" stroke="#232A33" stroke-width="1"/>
+    <text x="40" y="380" fill="#6B7684" font-size="10.5">Proposed flow. No component exists; no behavior has been implemented, measured, or tested.</text>
+  </g>
+</svg>

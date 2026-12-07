@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="t">
+  <title id="t">EX-01 exploded view</title>
+  <desc>Exploded internal component illustration of the proposed EX-01, from top shell through light guide, main board, battery and bottom shell.</desc>
+  <rect width="1000" height="760" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="20" font-weight="700" letter-spacing="0.06em" fill="#E8ECEF">EX-01 · EXPLODED ASSEMBLY</text>
+    <text x="48" y="84" font-size="12.5" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">PROPOSED STACK · SIX LAYERS · ASSEMBLY ALONG A SINGLE VERTICAL AXIS</text>
+    <rect x="48" y="100" width="904" height="1" fill="#232A33"/>
+  </g>
+
+  <line x1="470" y1="120" x2="470" y2="700" stroke="#2A323C" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <g stroke-width="1.1">
+    <!-- top shell -->
+    <g transform="translate(320,128)">
+      <rect x="0" y="0" width="300" height="62" rx="26" fill="#1B222B" stroke="#4A5460"/>
+      <rect x="14" y="7" width="272" height="46" rx="20" fill="none" stroke="#39424D"/>
+      <circle cx="150" cy="30" r="18" fill="none" stroke="#4C8DFF" stroke-width="2.4"/>
+    </g>
+    <text x="648" y="158" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#C6CDD4">01 · Top shell</text>
+    <text x="648" y="176" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">Matte polycarbonate, soft-touch</text>
+    <text x="648" y="192" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">coating, 1.2 mm target wall</text>
+
+    <!-- button + light guide -->
+    <g transform="translate(320,214)">
+      <rect x="0" y="0" width="300" height="52" rx="22" fill="#161C24" stroke="#39424D"/>
+      <circle cx="150" cy="26" r="24" fill="#1D242D" stroke="#4C8DFF" stroke-width="2.6"/>
+      <circle cx="150" cy="26" r="15" fill="#0C1015" stroke="#5C6672" stroke-width="1"/>
+    </g>
+    <text x="648" y="236" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#C6CDD4">02 · Key and light guide</text>
+    <text x="648" y="254" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">Tactile dome, acrylic ring,</text>
+    <text x="648" y="270" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">16 addressable RGB segments</text>
+
+    <!-- main board -->
+    <g transform="translate(320,300)">
+      <rect x="0" y="0" width="300" height="76" rx="10" fill="#0F2A22" stroke="#3D6B57"/>
+      <rect x="24" y="14" width="118" height="48" rx="4" fill="#1A2028" stroke="#5C6672"/>
+      <text x="83" y="43" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="0.1em" fill="#8C97A3">ESP32-S3</text>
+      <rect x="162" y="22" width="48" height="32" rx="4" fill="#242B34" stroke="#5C6672"/>
+      <text x="186" y="42" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="8" font-weight="600" fill="#8C97A3">MIC</text>
+      <rect x="228" y="22" width="52" height="32" rx="4" fill="#242B34" stroke="#5C6672"/>
+      <text x="254" y="42" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="8" font-weight="600" fill="#8C97A3">HAPTIC</text>
+      <path d="M0 8 H-14 M0 68 H-14" stroke="#3D6B57" stroke-width="1"/>
+    </g>
+    <text x="648" y="330" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#C6CDD4">03 · Main board</text>
+    <text x="648" y="348" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">4-layer FR-4, module-based radio,</text>
+    <text x="648" y="364" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">separate haptic driver stage</text>
+
+    <!-- antenna / shield -->
+    <g transform="translate(320,404)">
+      <rect x="0" y="0" width="300" height="34" rx="8" fill="#171D25" stroke="#4A5460" stroke-dasharray="6 4"/>
+      <text x="150" y="23" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="0.14em" fill="#8C97A3">2.4 GHZ ANTENNA · KEEPOUT ZONE</text>
+    </g>
+    <text x="648" y="426" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#C6CDD4">04 · Antenna</text>
+    <text x="648" y="444" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">PCB or FPC antenna, kept clear of</text>
+    <text x="648" y="460" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">the battery and any metal frame</text>
+
+    <!-- battery -->
+    <g transform="translate(320,466)">
+      <rect x="0" y="0" width="300" height="72" rx="18" fill="#161C24" stroke="#39424D"/>
+      <rect x="20" y="18" width="72" height="36" rx="6" fill="none" stroke="#5C6672"/>
+      <text x="56" y="42" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8C97A3">PROT</text>
+      <text x="200" y="40" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#8C97A3">1S LiPo 350 mAh</text>
+    </g>
+    <text x="648" y="494" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#C6CDD4">05 · Cell and protection</text>
+    <text x="648" y="512" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">Protected cell, NTC thermistor,</text>
+    <text x="648" y="528" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">charge controller, fuel gauge</text>
+
+    <!-- bottom shell -->
+    <g transform="translate(320,580)">
+      <rect x="0" y="0" width="300" height="62" rx="26" fill="#1B222B" stroke="#4A5460"/>
+      <rect x="14" y="7" width="272" height="46" rx="20" fill="none" stroke="#39424D"/>
+      <circle cx="90" cy="30" r="7" fill="#5C6672" stroke="#8C97A3"/>
+      <circle cx="120" cy="30" r="7" fill="#242B34" stroke="#5C6672"/>
+      <rect x="200" y="20" width="46" height="20" rx="6" fill="#10151B" stroke="#4A5460"/>
+    </g>
+    <text x="648" y="606" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#C6CDD4">06 · Bottom shell and contacts</text>
+    <text x="648" y="624" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">Cradle pads, USB-C cut-out,</text>
+    <text x="648" y="640" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6F7A85">retaining clips, single gasket</text>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="700" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#4C8DFF">ASSEMBLY NOTE</text>
+    <text x="48" y="720" font-size="11" fill="#8C97A3">Six layers are proposed to keep the service path to four fasteners and one connector. No tooling, board, or test build exists.</text>
+  </g>
+  <text x="48" y="742" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.06em" fill="#5C6672">CONCEPT ILLUSTRATION · COMPONENT CHOICES ARE CANDIDATES, NOT FINAL SELECTIONS</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Proposed education workflow: request, retrieve context, plan, approval, draft, verify, deliver">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4C8DFF"/>
+    </marker>
+    <marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F5A524"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="40" y="46" fill="#E8ECEF" font-size="18" letter-spacing="0.04em" font-weight="600">EDUCATION — RESEARCH ASSISTANCE WHILE AWAY FROM THE DESK</text>
+    <text x="40" y="72" fill="#9AA4AE" font-size="12.5" letter-spacing="0.02em">Objective: "Find my research on the water-treatment assignment and prepare a draft for review."</text>
+
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="20" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="90" y="185" fill="#E8ECEF">Request</text>
+      <text x="90" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">push to talk</text>
+
+      <rect x="190" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#7C8CFF"/>
+      <text x="260" y="185" fill="#E8ECEF">Retrieve</text>
+      <text x="260" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">memory · L0</text>
+
+      <rect x="360" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="430" y="185" fill="#E8ECEF">Plan</text>
+      <text x="430" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">Core</text>
+
+      <rect x="530" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#F5A524"/>
+      <text x="600" y="185" fill="#F5A524">Approval</text>
+      <text x="600" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">Sentinel · L2</text>
+
+      <rect x="700" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#4C8DFF"/>
+      <text x="770" y="185" fill="#E8ECEF">Draft</text>
+      <text x="770" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">Executor · L1</text>
+
+      <rect x="870" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#3DDC97"/>
+      <text x="940" y="185" fill="#E8ECEF">Verify</text>
+      <text x="940" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">citations checked</text>
+
+      <rect x="1040" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="1110" y="185" fill="#E8ECEF">Deliver</text>
+      <text x="1110" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">Control Center</text>
+    </g>
+
+    <g stroke="#4C8DFF" stroke-width="1.5">
+      <line x1="162" y1="195" x2="186" y2="195" marker-end="url(#ah)"/>
+      <line x1="332" y1="195" x2="356" y2="195" marker-end="url(#ah)"/>
+      <line x1="672" y1="195" x2="696" y2="195" marker-end="url(#ah)"/>
+      <line x1="842" y1="195" x2="866" y2="195" marker-end="url(#ah)"/>
+    </g>
+    <line x1="502" y1="195" x2="526" y2="195" stroke="#F5A524" stroke-width="1.5" marker-end="url(#ahm)"/>
+    <line x1="1012" y1="195" x2="1036" y2="195" stroke="#3DDC97" stroke-width="1.5" marker-end="url(#ah)"/>
+
+    <g fill="#9AA4AE" font-size="10" text-anchor="middle">
+      <text x="174" y="185">audio</text>
+      <text x="344" y="185">intent</text>
+      <text x="514" y="185">proposal</text>
+      <text x="684" y="185">token</text>
+      <text x="854" y="185">change set</text>
+      <text x="1024" y="185">result</text>
+    </g>
+
+    <g font-size="10.5" fill="#9AA4AE">
+      <text x="40" y="292">Retrieval stays at Level 0. Drafting is Level 1 local work. Nothing is submitted, emailed, or shared without a Level 2 approval token bound to that specific action.</text>
+      <text x="40" y="312">The system is proposed to surface sources alongside generated prose so the student, not the tool, decides what is submitted and how assistance is disclosed.</text>
+    </g>
+
+    <line x1="40" y1="352" x2="1160" y2="352" stroke="#232A33" stroke-width="1"/>
+    <text x="40" y="380" fill="#6B7684" font-size="10.5">Proposed flow. No component exists; no behavior has been implemented, measured, or tested.</text>
+  </g>
+</svg>

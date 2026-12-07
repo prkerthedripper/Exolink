@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 660" role="img" aria-labelledby="t d">
+  <title id="t">EXOMIND proposed development roadmap</title>
+  <desc>Eight proposed development phases from project foundation to experimental autonomy, with only Phase 0 marked as in progress.</desc>
+  <defs>
+    <linearGradient id="rl" x1="0" y1="0" x2="1400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4C8DFF"/>
+      <stop offset="0.5" stop-color="#4C8DFF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#4C8DFF" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="660" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="21" font-weight="700" letter-spacing="0.05em" fill="#E8ECEF">EXOMIND · PROPOSED DEVELOPMENT ROADMAP</text>
+    <text x="48" y="84" font-size="12" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">EIGHT PHASES · ONLY PHASE 0 HAS BEGUN · NO PHASE HAS PRODUCED WORKING SOFTWARE OR HARDWARE</text>
+    <rect x="48" y="100" width="1304" height="1" fill="#232A33"/>
+  </g>
+
+  <line x1="80" y1="196" x2="1330" y2="196" stroke="url(#rl)" stroke-width="2"/>
+  <g stroke="#2A323C" stroke-width="1" stroke-dasharray="3 6">
+    <path d="M106 208 V214 M278 208 V214 M450 208 V214 M622 208 V214 M794 208 V214 M966 208 V214 M1138 208 V214 M1310 208 V214"/>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <!-- P0 -->
+    <g>
+      <circle cx="106" cy="196" r="9" fill="#4C8DFF"/>
+      <circle cx="106" cy="196" r="17" fill="none" stroke="#4C8DFF" stroke-width="1" opacity="0.35"/>
+      <text x="106" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#4C8DFF">PHASE 0</text>
+      <text x="106" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E8ECEF">Foundation</text>
+      <rect x="50" y="248" width="112" height="20" rx="10" fill="#0F2A22" stroke="#3DDC97"/>
+      <text x="106" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.08em" fill="#3DDC97">IN PROGRESS</text>
+      <g font-size="9.5" fill="#8C97A3">
+        <text x="106" y="292" text-anchor="middle">Founding docs</text>
+        <text x="106" y="308" text-anchor="middle">Research survey</text>
+        <text x="106" y="324" text-anchor="middle">Architecture plan</text>
+        <text x="106" y="340" text-anchor="middle">Security policy</text>
+      </g>
+    </g>
+    <!-- P1 -->
+    <g>
+      <circle cx="278" cy="196" r="7" fill="#12161C" stroke="#4A5460" stroke-width="1.6"/>
+      <text x="278" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PHASE 1</text>
+      <text x="278" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C6CDD4">Intelligence</text>
+      <rect x="230" y="248" width="96" height="20" rx="10" fill="none" stroke="#2E3641"/>
+      <text x="278" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.10em" fill="#5C6672">PLANNED</text>
+      <g font-size="9.5" fill="#6F7A85">
+        <text x="278" y="292" text-anchor="middle">Speech to text</text>
+        <text x="278" y="308" text-anchor="middle">Model routing</text>
+        <text x="278" y="324" text-anchor="middle">Task planning</text>
+        <text x="278" y="340" text-anchor="middle">Basic tools</text>
+      </g>
+    </g>
+    <!-- P2 -->
+    <g>
+      <circle cx="450" cy="196" r="7" fill="#12161C" stroke="#4A5460" stroke-width="1.6"/>
+      <text x="450" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PHASE 2</text>
+      <text x="450" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C6CDD4">Desktop</text>
+      <rect x="402" y="248" width="96" height="20" rx="10" fill="none" stroke="#2E3641"/>
+      <text x="450" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.10em" fill="#5C6672">PLANNED</text>
+      <g font-size="9.5" fill="#6F7A85">
+        <text x="450" y="292" text-anchor="middle">Secure agent</text>
+        <text x="450" y="308" text-anchor="middle">File access</text>
+        <text x="450" y="324" text-anchor="middle">Browser control</text>
+        <text x="450" y="340" text-anchor="middle">Verification</text>
+      </g>
+    </g>
+    <!-- P3 -->
+    <g>
+      <circle cx="622" cy="196" r="7" fill="#12161C" stroke="#4A5460" stroke-width="1.6"/>
+      <text x="622" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PHASE 3</text>
+      <text x="622" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C6CDD4">Memory</text>
+      <rect x="574" y="248" width="96" height="20" rx="10" fill="none" stroke="#2E3641"/>
+      <text x="622" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.10em" fill="#5C6672">PLANNED</text>
+      <g font-size="9.5" fill="#6F7A85">
+        <text x="622" y="292" text-anchor="middle">Document index</text>
+        <text x="622" y="308" text-anchor="middle">Semantic search</text>
+        <text x="622" y="324" text-anchor="middle">Preferences</text>
+        <text x="622" y="340" text-anchor="middle">Memory controls</text>
+      </g>
+    </g>
+    <!-- P4 -->
+    <g>
+      <circle cx="794" cy="196" r="7" fill="#12161C" stroke="#4A5460" stroke-width="1.6"/>
+      <text x="794" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PHASE 4</text>
+      <text x="794" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C6CDD4">Mobile</text>
+      <rect x="746" y="248" width="96" height="20" rx="10" fill="none" stroke="#2E3641"/>
+      <text x="794" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.10em" fill="#5C6672">PLANNED</text>
+      <g font-size="9.5" fill="#6F7A85">
+        <text x="794" y="292" text-anchor="middle">Companion app</text>
+        <text x="794" y="308" text-anchor="middle">Remote link</text>
+        <text x="794" y="324" text-anchor="middle">Notifications</text>
+        <text x="794" y="340" text-anchor="middle">Approvals</text>
+      </g>
+    </g>
+    <!-- P5 -->
+    <g>
+      <circle cx="966" cy="196" r="7" fill="#12161C" stroke="#4A5460" stroke-width="1.6"/>
+      <text x="966" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PHASE 5</text>
+      <text x="966" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C6CDD4">EX-01 hardware</text>
+      <rect x="918" y="248" width="96" height="20" rx="10" fill="none" stroke="#2E3641"/>
+      <text x="966" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.10em" fill="#5C6672">PLANNED</text>
+      <g font-size="9.5" fill="#6F7A85">
+        <text x="966" y="292" text-anchor="middle">Dev board</text>
+        <text x="966" y="308" text-anchor="middle">Mic and key</text>
+        <text x="966" y="324" text-anchor="middle">Haptics and LED</text>
+        <text x="966" y="340" text-anchor="middle">Printed shell</text>
+      </g>
+    </g>
+    <!-- P6 -->
+    <g>
+      <circle cx="1138" cy="196" r="7" fill="#12161C" stroke="#4A5460" stroke-width="1.6"/>
+      <text x="1138" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PHASE 6</text>
+      <text x="1138" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C6CDD4">Integration</text>
+      <rect x="1090" y="248" width="96" height="20" rx="10" fill="none" stroke="#2E3641"/>
+      <text x="1138" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.10em" fill="#5C6672">PLANNED</text>
+      <g font-size="9.5" fill="#6F7A85">
+        <text x="1138" y="292" text-anchor="middle">End to end</text>
+        <text x="1138" y="308" text-anchor="middle">Reliability</text>
+        <text x="1138" y="324" text-anchor="middle">Security review</text>
+        <text x="1138" y="340" text-anchor="middle">Usability trials</text>
+      </g>
+    </g>
+    <!-- P7 -->
+    <g>
+      <circle cx="1310" cy="196" r="7" fill="#12161C" stroke="#4A5460" stroke-width="1.6"/>
+      <text x="1310" y="164" text-anchor="middle" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PHASE 7</text>
+      <text x="1310" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C6CDD4">Autonomy</text>
+      <rect x="1262" y="248" width="96" height="20" rx="10" fill="none" stroke="#2E3641"/>
+      <text x="1310" y="262" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.10em" fill="#5C6672">RESEARCH</text>
+      <g font-size="9.5" fill="#6F7A85">
+        <text x="1310" y="292" text-anchor="middle">Background work</text>
+        <text x="1310" y="308" text-anchor="middle">Proactive alerts</text>
+        <text x="1310" y="324" text-anchor="middle">More integrations</text>
+        <text x="1310" y="340" text-anchor="middle">Multi-agent</text>
+      </g>
+    </g>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="48" y="392" width="640" height="216" rx="12" fill="#12161C" stroke="#232A33"/>
+    <text x="72" y="422" font-size="10" font-weight="700" letter-spacing="0.14em" fill="#F5A524">SEQUENCING RULES</text>
+    <g font-size="10.5" fill="#8C97A3">
+      <text x="72" y="450">A phase does not begin until the previous phase has an exit review.</text>
+      <text x="72" y="472">No hardware phase starts before the software loop is reliable on a desktop.</text>
+      <text x="72" y="494">Security work is continuous, not a phase; every phase faces the threat model.</text>
+      <text x="72" y="516">Phases may stall. Stalls are recorded in the devlog rather than hidden.</text>
+      <text x="72" y="538">No public date is promised for any phase, including this one.</text>
+      <text x="72" y="566" fill="#6F7A85">Phase 0 items are documentation only. Nothing in Phase 1 through 7 has started.</text>
+      <text x="72" y="584" fill="#6F7A85">Phase durations, effort and cost are deliberately left unestimated here.</text>
+    </g>
+
+    <rect x="712" y="392" width="640" height="216" rx="12" fill="#12161C" stroke="#232A33"/>
+    <text x="736" y="422" font-size="10" font-weight="700" letter-spacing="0.14em" fill="#4C8DFF">DEFINITION OF DONE, PHASE 1</text>
+    <g font-size="10.5" fill="#8C97A3">
+      <text x="736" y="450">A spoken request is transcribed, planned and executed against one read-only tool,</text>
+      <text x="736" y="470">with the plan visible to the user before dispatch.</text>
+      <text x="736" y="498">It is not done until the evaluation harness reports a task success rate and a</text>
+      <text x="736" y="518">clarification rate over a fixed test set, and a failed task is visibly failed.</text>
+      <text x="736" y="546" fill="#F5A524">A demo that works once is not a passing milestone.</text>
+      <text x="736" y="574" fill="#6F7A85">The same standard applies to every later phase.</text>
+    </g>
+  </g>
+  <text x="48" y="638" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.05em" fill="#5C6672">PROPOSED ROADMAP · STATUS IS CURRENT AS OF DOCUMENTATION RELEASE 0.1.0 AND IS NOT A SCHEDULE COMMITMENT</text>
+</svg>

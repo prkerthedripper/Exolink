@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="exomindSymbolTitle">
+  <title id="exomindSymbolTitle">EXOMIND symbol</title>
+  <desc>An aperture of six segments; the upper-right facet breaks outward, representing intelligence extending beyond the core.</desc>
+  <g fill="none" stroke="#E8ECEF" stroke-width="16" stroke-linecap="round">
+    <path d="M101.32 54.70 A78 78 0 0 1 154.68 54.70"/>
+    <path d="M204.81 141.55 A78 78 0 0 1 178.14 187.75"/>
+    <path d="M154.68 201.30 A78 78 0 0 1 101.32 201.30"/>
+    <path d="M77.86 187.75 A78 78 0 0 1 51.19 141.55"/>
+    <path d="M51.19 114.45 A78 78 0 0 1 77.86 68.25"/>
+  </g>
+  <g fill="none" stroke="#4C8DFF" stroke-width="16" stroke-linecap="round">
+    <path d="M178.14 68.25 A92 92 0 0 1 205.42 118.71"/>
+  </g>
+  <circle cx="128" cy="128" r="9" fill="#E8ECEF"/>
+</svg>

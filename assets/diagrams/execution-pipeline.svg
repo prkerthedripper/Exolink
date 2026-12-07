@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 520" width="1300" height="520" role="img" aria-labelledby="t d">
+  <title id="t">EXOMIND task execution pipeline</title>
+  <desc id="d">Proposed task state machine drawn as a left-to-right pipeline with a retry loop and a cancellation path. Not implemented.</desc>
+  <defs>
+    <marker id="p-mut" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#9AA4AE"/></marker>
+    <marker id="p-blue" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#4C8DFF"/></marker>
+    <marker id="p-amber" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#F5A524"/></marker>
+    <marker id="p-violet" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C8CFF"/></marker>
+    <marker id="p-green" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#3DDC97"/></marker>
+    <marker id="p-red" viewBox="0 0 8 8" refX="7" refY="3" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#E5484D"/></marker>
+  </defs>
+
+  <rect x="0" y="0" width="1300" height="520" rx="16" fill="#0E1116" stroke="#232A33" stroke-width="1"/>
+
+  <text x="48" y="58" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="0.09em" fill="#E8ECEF">EXOMIND / TASK EXECUTION PIPELINE</text>
+  <text x="48" y="82" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA4AE">Proposed task state machine. Every transition is a proposed contract; no state machine has been implemented.</text>
+
+  <!-- main pipeline -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="48" y="150" width="150" height="72" rx="9" fill="#151A21" stroke="#9AA4AE" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="64" y="182" font-size="13" font-weight="600" fill="#E8ECEF">pending</text>
+    <text x="64" y="201" font-size="10" fill="#9AA4AE">accepted</text>
+
+    <rect x="228" y="150" width="150" height="72" rx="9" fill="#151A21" stroke="#4C8DFF" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="244" y="182" font-size="13" font-weight="600" fill="#E8ECEF">planning</text>
+    <text x="244" y="201" font-size="10" fill="#9AA4AE">task DAG built</text>
+
+    <rect x="408" y="150" width="196" height="72" rx="9" fill="#151A21" stroke="#F5A524" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="424" y="182" font-size="13" font-weight="600" fill="#E8ECEF">awaiting approval</text>
+    <text x="424" y="201" font-size="10" fill="#9AA4AE">level 2 and above</text>
+
+    <rect x="634" y="150" width="150" height="72" rx="9" fill="#151A21" stroke="#7C8CFF" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="650" y="182" font-size="13" font-weight="600" fill="#E8ECEF">running</text>
+    <text x="650" y="201" font-size="10" fill="#9AA4AE">workers active</text>
+
+    <rect x="814" y="150" width="150" height="72" rx="9" fill="#151A21" stroke="#6FA8FF" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="830" y="182" font-size="13" font-weight="600" fill="#E8ECEF">verifying</text>
+    <text x="830" y="201" font-size="10" fill="#9AA4AE">evidence checked</text>
+
+    <rect x="994" y="150" width="152" height="72" rx="9" fill="#151A21" stroke="#3DDC97" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="1010" y="182" font-size="13" font-weight="600" fill="#E8ECEF">succeeded</text>
+    <text x="1010" y="201" font-size="10" fill="#9AA4AE">gaps reported</text>
+
+    <!-- alternate states -->
+    <rect x="228" y="350" width="150" height="72" rx="9" fill="#151A21" stroke="#4C8DFF" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="244" y="382" font-size="13" font-weight="600" fill="#E8ECEF">needs input</text>
+    <text x="244" y="401" font-size="10" fill="#9AA4AE">question pending</text>
+
+    <rect x="634" y="350" width="150" height="72" rx="9" fill="#151A21" stroke="#E5484D" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="650" y="382" font-size="13" font-weight="600" fill="#E8ECEF">failed</text>
+    <text x="650" y="401" font-size="10" fill="#9AA4AE">retries exhausted</text>
+
+    <rect x="880" y="350" width="150" height="72" rx="9" fill="#151A21" stroke="#9AA4AE" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="896" y="382" font-size="13" font-weight="600" fill="#E8ECEF">cancelled</text>
+    <text x="896" y="401" font-size="10" fill="#9AA4AE">user or kill switch</text>
+  </g>
+
+  <!-- transitions -->
+  <g fill="none" stroke-width="1.6">
+    <path d="M198,186 L220,186" stroke="#9AA4AE" marker-end="url(#p-mut)"/>
+    <path d="M378,186 L400,186" stroke="#9AA4AE" marker-end="url(#p-mut)"/>
+    <path d="M604,186 L626,186" stroke="#F5A524" marker-end="url(#p-amber)"/>
+    <path d="M784,186 L806,186" stroke="#9AA4AE" marker-end="url(#p-mut)"/>
+    <path d="M964,186 L986,186" stroke="#3DDC97" marker-end="url(#p-green)"/>
+
+    <path d="M303,222 L303,342" stroke="#4C8DFF" marker-end="url(#p-blue)"/>
+    <path d="M283,350 L283,230" stroke="#4C8DFF" stroke-dasharray="6 4" marker-end="url(#p-blue)"/>
+
+    <path d="M882,222 L882,300 L710,300 L710,342" stroke="#E5484D" marker-end="url(#p-red)"/>
+    <path d="M770,222 L770,320 L950,320 L950,342" stroke="#9AA4AE" stroke-dasharray="6 4" marker-end="url(#p-mut)"/>
+
+    <path d="M878,150 L878,116 L702,116 L702,142" stroke="#F5A524" stroke-dasharray="6 4" marker-end="url(#p-amber)"/>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5">
+    <text x="619" y="140" fill="#F5A524" text-anchor="middle">gate</text>
+    <text x="312" y="292" fill="#4C8DFF" text-anchor="start">ask</text>
+    <text x="712" y="110" fill="#F5A524">retry once, replanned</text>
+    <text x="864" y="336" fill="#E5484D" text-anchor="end">unsatisfied</text>
+    <text x="962" y="336" fill="#9AA4AE">stop</text>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#7F8994">
+    <text x="48" y="462">Approval tokens are bound to one action digest and expire in minutes; approval is never batched for level 3.</text>
+    <text x="48" y="482">State is checkpointed after every completed node so that cancellation and resume can name what was already done.</text>
+    <text x="48" y="502">Verification compares observed evidence with the expected effect declared at planning time, not with the tool's own success flag.</text>
+  </g>
+</svg>

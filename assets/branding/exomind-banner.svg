@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">EXOMIND — Intelligence beyond the human mind</title>
+  <desc>Repository banner: the EXOMIND aperture symbol, wordmark, tagline, and a dimensioned line elevation of the proposed EX-01 pocket interface.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#E8ECEF" stroke-width="1" opacity="0.045"/>
+    </pattern>
+    <linearGradient id="topline" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B0D10"/>
+      <stop offset="0.28" stop-color="#4C8DFF"/>
+      <stop offset="0.72" stop-color="#4C8DFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0B0D10"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4C8DFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20262E"/>
+      <stop offset="0.55" stop-color="#12161C"/>
+      <stop offset="1" stop-color="#0C1015"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="560" fill="#0B0D10"/>
+  <rect width="1600" height="560" fill="url(#grid)"/>
+  <rect y="0" width="1600" height="2" fill="url(#topline)"/>
+  <ellipse cx="1290" cy="280" rx="300" ry="300" fill="url(#halo)"/>
+
+  <!-- symbol -->
+  <g transform="translate(96,88)">
+    <g fill="none" stroke="#E8ECEF" stroke-width="6.5" stroke-linecap="round">
+      <path d="M41.32 10.70 A34 34 0 0 1 58.68 10.70"/>
+      <path d="M76.81 41.55 A34 34 0 0 1 70.14 59.75"/>
+      <path d="M58.68 73.30 A34 34 0 0 1 41.32 73.30"/>
+      <path d="M29.86 59.75 A34 34 0 0 1 23.19 41.55"/>
+      <path d="M23.19 26.45 A34 34 0 0 1 29.86 14.25"/>
+    </g>
+    <g fill="none" stroke="#4C8DFF" stroke-width="6.5" stroke-linecap="round">
+      <path d="M70.14 14.25 A40 40 0 0 1 82.00 36.20"/>
+    </g>
+    <circle cx="50" cy="42" r="3.9" fill="#E8ECEF"/>
+  </g>
+
+  <text x="96" y="272" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="700" letter-spacing="20" fill="#F2F5F7">EXOMIND</text>
+  <rect x="100" y="300" width="700" height="1" fill="#232A33"/>
+  <text x="100" y="348" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="500" letter-spacing="9" fill="#9AA4AE">INTELLIGENCE BEYOND THE HUMAN MIND</text>
+  <text x="100" y="392" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="4.2" fill="#4C8DFF">NON-INVASIVE PORTABLE PERSONAL INTELLIGENCE SYSTEM</text>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" fill="#6F7A85">
+    <text x="100" y="486" font-size="13" font-weight="600" letter-spacing="3.2">RESEARCH PROJECT · CONCEPT AND RESEARCH</text>
+    <text x="100" y="512" font-size="13" font-weight="600" letter-spacing="3.2">DOCUMENTATION RELEASE 0.1.0 · DECEMBER 2026</text>
+  </g>
+
+  <!-- EX-01 elevation -->
+  <g transform="translate(1150,28) scale(2)">
+    <rect x="0" y="0" width="152" height="248" rx="47" fill="url(#body)" stroke="#39424D" stroke-width="0.9"/>
+    <rect x="6.5" y="6.5" width="139" height="235" rx="41" fill="none" stroke="#2A323C" stroke-width="0.6" opacity="0.7"/>
+    <circle cx="76" cy="112" r="30" fill="none" stroke="#4C8DFF" stroke-width="2.2" opacity="0.95"/>
+    <circle cx="76" cy="112" r="30" fill="none" stroke="#4C8DFF" stroke-width="6" opacity="0.16"/>
+    <circle cx="76" cy="112" r="24.5" fill="#161B22" stroke="#333C47" stroke-width="0.8"/>
+    <circle cx="76" cy="112" r="24.5" fill="none" stroke="#4C8DFF" stroke-width="1" opacity="0.25"/>
+    <circle cx="76" cy="196" r="3" fill="#080A0D" stroke="#2E3641" stroke-width="0.6"/>
+    <circle cx="76" cy="196" r="6.4" fill="none" stroke="#2E3641" stroke-width="0.5" opacity="0.55"/>
+    <rect x="65" y="239.5" width="22" height="6" rx="3" fill="#080A0D" stroke="#39424D" stroke-width="0.6"/>
+  </g>
+
+  <!-- dimension guides -->
+  <g stroke="#39424D" stroke-width="1" fill="none">
+    <path d="M1466 30 V74 M1466 78 H1470 M1466 78 V522 M1466 522 H1470" opacity="0.55"/>
+    <path d="M1464 30 H1478 M1464 524 H1478" opacity="0.55"/>
+    <path d="M1478 78 H1486 M1478 522 H1486" stroke-dasharray="3 3" opacity="0.45"/>
+  </g>
+  <text x="1494" y="304" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1.6" fill="#7D8894" transform="rotate(90 1494 304)">62 MM · TARGET</text>
+  <text x="1150" y="548" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2.6" fill="#5C6672">EX-01 POCKET INTERFACE · FRONT ELEVATION · CONCEPT</text>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1020" role="img" aria-labelledby="t d">
+  <title id="t">EXOMIND interaction sequence</title>
+  <desc>Sequence diagram of the proposed nine-step interaction loop, from key activation to memory commit, across user, device, phone, core, executor and memory.</desc>
+  <defs>
+    <marker id="sCmd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4C8DFF"/></marker>
+    <marker id="sAudio" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6FA8FF"/></marker>
+    <marker id="sAuth" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="sExec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7C8CFF"/></marker>
+    <marker id="sRes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3DDC97"/></marker>
+  </defs>
+
+  <rect width="1400" height="1020" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="21" font-weight="700" letter-spacing="0.05em" fill="#E8ECEF">EXOMIND · INTERACTION SEQUENCE</text>
+    <text x="48" y="84" font-size="12" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">THE PROPOSED NINE-STEP LOOP · AUTHORIZATION SITS BETWEEN PLANNING AND EXECUTION</text>
+    <rect x="48" y="100" width="1304" height="1" fill="#232A33"/>
+  </g>
+
+  <!-- lifelines -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <g>
+      <rect x="60" y="122" width="130" height="42" rx="8" fill="#151A21" stroke="#39424D"/>
+      <text x="125" y="149" text-anchor="middle" font-size="12" font-weight="700" fill="#E8ECEF">User</text>
+      <line x1="125" y1="164" x2="125" y2="930" stroke="#2A323C" stroke-width="1" stroke-dasharray="5 6"/>
+    </g>
+    <g>
+      <rect x="268" y="122" width="130" height="42" rx="8" fill="#151A21" stroke="#39424D"/>
+      <text x="333" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="#E8ECEF">EX-01</text>
+      <text x="333" y="157" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#8C97A3">DEVICE</text>
+      <line x1="333" y1="164" x2="333" y2="930" stroke="#2A323C" stroke-width="1" stroke-dasharray="5 6"/>
+    </g>
+    <g>
+      <rect x="476" y="122" width="140" height="42" rx="8" fill="#151A21" stroke="#39424D"/>
+      <text x="546" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="#E8ECEF">Mobile Bridge</text>
+      <text x="546" y="157" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#8C97A3">PHONE</text>
+      <line x1="546" y1="164" x2="546" y2="930" stroke="#2A323C" stroke-width="1" stroke-dasharray="5 6"/>
+    </g>
+    <g>
+      <rect x="694" y="122" width="130" height="42" rx="8" fill="#151A21" stroke="#4C8DFF"/>
+      <text x="759" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="#E8ECEF">Core</text>
+      <text x="759" y="157" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#8C97A3">+ SENTINEL</text>
+      <line x1="759" y1="164" x2="759" y2="930" stroke="#2A323C" stroke-width="1" stroke-dasharray="5 6"/>
+    </g>
+    <g>
+      <rect x="902" y="122" width="130" height="42" rx="8" fill="#151A21" stroke="#39424D"/>
+      <text x="967" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="#E8ECEF">Executor</text>
+      <text x="967" y="157" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#8C97A3">WORKERS</text>
+      <line x1="967" y1="164" x2="967" y2="930" stroke="#2A323C" stroke-width="1" stroke-dasharray="5 6"/>
+    </g>
+    <g>
+      <rect x="1110" y="122" width="150" height="42" rx="8" fill="#151A21" stroke="#39424D"/>
+      <text x="1185" y="143" text-anchor="middle" font-size="12" font-weight="700" fill="#E8ECEF">Memory</text>
+      <text x="1185" y="157" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing="0.12em" fill="#8C97A3">+ CONTROL CENTER</text>
+      <line x1="1185" y1="164" x2="1185" y2="930" stroke="#2A323C" stroke-width="1" stroke-dasharray="5 6"/>
+    </g>
+  </g>
+
+  <!-- step brackets -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <g stroke="#2A323C" stroke-width="1" fill="none">
+      <path d="M60 196 V228 M60 196 H68 M60 228 H68"/>
+      <path d="M60 256 V300 M60 256 H68 M60 300 H68"/>
+      <path d="M60 322 V400 M60 322 H68 M60 400 H68"/>
+      <path d="M60 424 V462 M60 424 H68 M60 462 H68"/>
+      <path d="M60 484 V560 M60 484 H68 M60 560 H68"/>
+      <path d="M60 582 V666 M60 582 H68 M60 666 H68"/>
+      <path d="M60 688 V744 M60 688 H68 M60 744 H68"/>
+      <path d="M60 766 V846 M60 766 H68 M60 846 H68"/>
+      <path d="M60 868 V922 M60 868 H68 M60 922 H68"/>
+    </g>
+    <g font-size="9.5" font-weight="700" fill="#4C8DFF">
+      <text x="52" y="208" text-anchor="end">1</text>
+      <text x="52" y="274" text-anchor="end">2</text>
+      <text x="52" y="358" text-anchor="end">3</text>
+      <text x="52" y="440" text-anchor="end">4</text>
+      <text x="52" y="518" text-anchor="end">5</text>
+      <text x="52" y="620" text-anchor="end">6</text>
+      <text x="52" y="712" text-anchor="end">7</text>
+      <text x="52" y="802" text-anchor="end">8</text>
+      <text x="52" y="892" text-anchor="end">9</text>
+    </g>
+  </g>
+
+  <!-- messages -->
+  <g fill="none" stroke-width="1.6" stroke-linecap="round" font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <path d="M125 212 H327" stroke="#4C8DFF" marker-end="url(#sCmd)"/>
+    <path d="M333 240 H131" stroke="#3DDC97" marker-end="url(#sRes)" stroke-dasharray="5 4"/>
+    <path d="M333 278 H540" stroke="#6FA8FF" marker-end="url(#sAudio)"/>
+    <path d="M546 352 H753" stroke="#4C8DFF" marker-end="url(#sCmd)"/>
+    <path d="M753 388 H552" stroke="#F5A524" marker-end="url(#sAuth)" stroke-dasharray="5 4"/>
+    <path d="M759 436 H759" stroke="#4C8DFF" marker-end="url(#sCmd)"/>
+    <path d="M759 472 H1179" stroke="#4C8DFF" marker-end="url(#sCmd)"/>
+    <path d="M1185 496 H765" stroke="#3DDC97" marker-end="url(#sRes)" stroke-dasharray="5 4"/>
+    <path d="M759 548 H1179" stroke="#F5A524" marker-end="url(#sAuth)"/>
+    <path d="M1185 578 H765" stroke="#3DDC97" marker-end="url(#sRes)" stroke-dasharray="5 4"/>
+    <path d="M759 606 H955" stroke="#7C8CFF" marker-end="url(#sExec)"/>
+    <path d="M967 640 H765" stroke="#3DDC97" marker-end="url(#sRes)" stroke-dasharray="5 4"/>
+    <path d="M759 700 H961" stroke="#7C8CFF" marker-end="url(#sExec)"/>
+    <path d="M967 728 H765" stroke="#3DDC97" marker-end="url(#sRes)" stroke-dasharray="5 4"/>
+    <path d="M759 778 H552" stroke="#3DDC97" marker-end="url(#sRes)"/>
+    <path d="M546 806 H339" stroke="#3DDC97" marker-end="url(#sRes)"/>
+    <path d="M333 830 H131" stroke="#3DDC97" marker-end="url(#sRes)" stroke-dasharray="5 4"/>
+    <path d="M765 884 H1179" stroke="#7C8CFF" marker-end="url(#sExec)"/>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#8C97A3">
+    <text x="228" y="204" text-anchor="middle">hold key</text>
+    <text x="238" y="234" text-anchor="middle" fill="#3DDC97">ring + haptic</text>
+    <text x="440" y="270" text-anchor="middle" fill="#6FA8FF">bounded audio stream</text>
+    <text x="652" y="344" text-anchor="middle">transcript + intent</text>
+    <text x="652" y="380" text-anchor="middle" fill="#F5A524">clarification if ambiguous</text>
+    <text x="770" y="456">decompose into task DAG</text>
+    <text x="972" y="464" text-anchor="middle">context query</text>
+    <text x="972" y="490" text-anchor="middle" fill="#3DDC97">ranked context</text>
+    <text x="974" y="540" text-anchor="middle" fill="#F5A524">approval request, scoped</text>
+    <text x="972" y="570" text-anchor="middle" fill="#3DDC97">user decision</text>
+    <text x="862" y="598" text-anchor="middle" fill="#7C8CFF">dispatch job</text>
+    <text x="868" y="632" text-anchor="middle" fill="#3DDC97">status</text>
+    <text x="866" y="692" text-anchor="middle" fill="#7C8CFF">verify result</text>
+    <text x="866" y="720" text-anchor="middle" fill="#3DDC97">artifact + checks</text>
+    <text x="652" y="770" text-anchor="middle" fill="#3DDC97">completion</text>
+    <text x="440" y="798" text-anchor="middle" fill="#3DDC97">deliver notification</text>
+    <text x="238" y="822" text-anchor="middle" fill="#3DDC97">haptic pattern</text>
+    <text x="972" y="876" text-anchor="middle" fill="#7C8CFF">commit outcome under retention policy</text>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="60" y="944" width="1272" height="46" rx="8" fill="#12161C" stroke="#232A33"/>
+    <text x="80" y="972" font-size="10.5" fill="#6F7A85">Sensitive, irreversible, financial or externally visible actions stop at step 5 and require an approval bound to one specific action. Cancellation is available at any step and revokes the active job.</text>
+  </g>
+  <text x="48" y="1004" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.05em" fill="#5C6672">PROPOSED SEQUENCE · NOT AN OBSERVED TRACE; NO COMPONENT SHOWN HERE IS BUILT</text>
+</svg>

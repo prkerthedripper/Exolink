@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" role="img" aria-labelledby="t">
+  <title id="t">EX-01 charging configuration</title>
+  <desc>Proposed charging configuration: cradle puck, USB-C power input, and charge indication states.</desc>
+  <defs>
+    <radialGradient id="cglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.4" stop-color="#4C8DFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cpuck" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#232A33"/>
+      <stop offset="1" stop-color="#0C1015"/>
+    </linearGradient>
+    <linearGradient id="cdev" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#252C36"/>
+      <stop offset="0.55" stop-color="#141A21"/>
+      <stop offset="1" stop-color="#090C10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="20" font-weight="700" letter-spacing="0.06em" fill="#E8ECEF">EX-01 · CHARGING CONFIGURATION</text>
+    <text x="48" y="84" font-size="12.5" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">CRADLE PUCK · USB-C POWER INPUT · NO EXPOSED CONTACTS ON THE FRONT FACE</text>
+    <rect x="48" y="100" width="1104" height="1" fill="#232A33"/>
+  </g>
+
+  <circle cx="300" cy="352" r="210" fill="url(#cglow)"/>
+  <circle cx="300" cy="352" r="146" fill="url(#cpuck)" stroke="#4A5460" stroke-width="1.3"/>
+  <circle cx="300" cy="352" r="146" fill="none" stroke="#4C8DFF" stroke-width="1.2" opacity="0.35"/>
+  <circle cx="300" cy="352" r="120" fill="#0B0F14" stroke="#2E3641" stroke-width="1"/>
+  <circle cx="300" cy="352" r="108" fill="none" stroke="#4C8DFF" stroke-width="6" opacity="0.14"/>
+
+  <g transform="translate(252,274)">
+    <rect x="0" y="0" width="96" height="156" rx="30" fill="url(#cdev)" stroke="#5A6470" stroke-width="1.2"/>
+    <circle cx="48" cy="62" r="19" fill="none" stroke="#4C8DFF" stroke-width="3.2"/>
+    <circle cx="48" cy="62" r="15" fill="#161B22" stroke="#3A434E" stroke-width="0.8"/>
+    <circle cx="48" cy="112" r="2.6" fill="#06090C"/>
+    <text x="48" y="142" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="7.5" font-weight="700" letter-spacing="0.22em" fill="#3F4854">EXOMIND</text>
+  </g>
+
+  <path d="M446 352 C 520 352, 540 316, 616 316" fill="none" stroke="#39424D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M446 352 C 520 352, 540 316, 616 316" fill="none" stroke="#12161C" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="616" y="302" width="34" height="28" rx="7" fill="#242B34" stroke="#5C6672" stroke-width="1.2"/>
+  <rect x="622" y="310" width="22" height="12" rx="6" fill="#06090C" stroke="#39424D" stroke-width="0.8"/>
+  <text x="672" y="322" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#8C97A3">USB-C · 5 V</text>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="120" y="540" font-size="11.5" font-weight="700" letter-spacing="0.10em" fill="#4C8DFF">CRADLE</text>
+    <text x="120" y="562" font-size="11" fill="#8C97A3">Pogo contacts, 4 pads, reverse-polarity protected</text>
+    <text x="120" y="580" font-size="11" fill="#8C97A3">Device seats by gravity; no moving connector parts</text>
+    <text x="120" y="598" font-size="11" fill="#8C97A3">Cable is USB-C at both ends; 5 V input only</text>
+
+    <text x="620" y="378" font-size="11.5" font-weight="700" letter-spacing="0.10em" fill="#F5A524">CHARGE STATES</text>
+    <g font-size="11" fill="#C6CDD4">
+      <text x="620" y="404">Blue breathing</text>
+      <text x="620" y="428">Blue steady</text>
+      <text x="620" y="452">Green double pulse</text>
+      <text x="620" y="476">Amber slow blink</text>
+      <text x="620" y="500">Red triple pulse</text>
+    </g>
+    <g font-size="11" fill="#6F7A85">
+      <text x="760" y="404">charging</text>
+      <text x="760" y="428">charge complete</text>
+      <text x="760" y="452">seated, fully charged</text>
+      <text x="760" y="476">temperature outside window</text>
+      <text x="760" y="500">contact or cell fault</text>
+    </g>
+    <g stroke="#232A33" stroke-width="1">
+      <path d="M620 386 H1000 M620 410 H1000 M620 434 H1000 M620 458 H1000 M620 482 H1000"/>
+    </g>
+
+    <text x="620" y="540" font-size="11.5" font-weight="700" letter-spacing="0.10em" fill="#4C8DFF">POWER TARGETS</text>
+    <text x="620" y="562" font-size="11" fill="#8C97A3">Cell 350 mAh nominal · 500 mA charge · 1S protection</text>
+    <text x="620" y="580" font-size="11" fill="#8C97A3">Estimated 1 to 2 days of light use; estimate is unverified</text>
+    <text x="620" y="598" font-size="11" fill="#8C97A3">No wireless charging in the first revision</text>
+  </g>
+
+  <text x="48" y="636" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.06em" fill="#5C6672">CONCEPT ILLUSTRATION · CHARGING ARCHITECTURE IS PROPOSED; NO POWER MEASUREMENT HAS BEEN MADE</text>
+</svg>

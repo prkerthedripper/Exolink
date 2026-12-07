@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-labelledby="socialTitle socialDesc">
+  <title id="socialTitle">EXOMIND social preview</title>
+  <desc>Social preview card: EXOMIND wordmark, tagline, and a wireframe elevation of the EX-01 concept device.</desc>
+  <defs>
+    <pattern id="grid2" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#E8ECEF" stroke-width="1" opacity="0.05"/>
+    </pattern>
+    <radialGradient id="halo2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4C8DFF" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4C8DFF"/>
+      <stop offset="0.5" stop-color="#4C8DFF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0B0D10"/>
+  <rect width="1280" height="640" fill="url(#grid2)"/>
+  <ellipse cx="1000" cy="330" rx="330" ry="300" fill="url(#halo2)"/>
+  <rect x="72" y="72" width="1136" height="1" fill="#232A33"/>
+  <rect x="72" y="72" width="420" height="1" fill="url(#edge)"/>
+
+  <g transform="translate(72,108)">
+    <g fill="none" stroke="#E8ECEF" stroke-width="5" stroke-linecap="round">
+      <path d="M31.32 8.70 A26 26 0 0 1 44.68 8.70"/>
+      <path d="M58.81 31.55 A26 26 0 0 1 53.14 45.75"/>
+      <path d="M44.68 57.30 A26 26 0 0 1 31.32 57.30"/>
+      <path d="M22.86 45.75 A26 26 0 0 1 17.19 31.55"/>
+      <path d="M17.19 20.45 A26 26 0 0 1 22.86 10.25"/>
+    </g>
+    <g fill="none" stroke="#4C8DFF" stroke-width="5" stroke-linecap="round">
+      <path d="M53.14 10.25 A31 31 0 0 1 62.20 26.60"/>
+    </g>
+    <circle cx="38" cy="33" r="3" fill="#E8ECEF"/>
+  </g>
+
+  <text x="72" y="268" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="84" font-weight="700" letter-spacing="16" fill="#F2F5F7">EXOMIND</text>
+  <text x="72" y="322" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="7.4" fill="#9AA4AE">INTELLIGENCE BEYOND THE HUMAN MIND</text>
+  <rect x="74" y="352" width="500" height="1" fill="#232A33"/>
+  <text x="72" y="392" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="500" letter-spacing="1.2" fill="#7D8894">Research and development of a non-invasive portable personal</text>
+  <text x="72" y="416" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="500" letter-spacing="1.2" fill="#7D8894">intelligence system connecting human intention with authorized</text>
+  <text x="72" y="440" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="500" letter-spacing="1.2" fill="#7D8894">autonomous digital execution.</text>
+  <text x="72" y="558" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#4C8DFF">CONCEPT AND RESEARCH · DOCUMENTATION 0.1.0</text>
+
+  <!-- wireframe elevation -->
+  <g transform="translate(892,96) scale(1.28)" stroke-linecap="round">
+    <rect x="0" y="0" width="152" height="248" rx="47" fill="none" stroke="#39424D" stroke-width="1.4"/>
+    <rect x="7" y="7" width="138" height="234" rx="40" fill="none" stroke="#262E38" stroke-width="1"/>
+    <circle cx="76" cy="112" r="30" fill="none" stroke="#4C8DFF" stroke-width="2.4"/>
+    <circle cx="76" cy="112" r="25" fill="none" stroke="#333C47" stroke-width="1.2"/>
+    <circle cx="76" cy="196" r="3" fill="#4C8DFF" opacity="0.7"/>
+    <rect x="65" y="239" width="22" height="7" rx="3.5" fill="none" stroke="#333C47" stroke-width="1.2"/>
+    <path d="M-26 0 H-14 M-26 248 H-14 M-20 0 V248" stroke="#2A323C" stroke-width="1" fill="none"/>
+    <path d="M-26 0 H-14 M-26 248 H-14" stroke="#2A323C" stroke-width="1" fill="none"/>
+    <path d="M178 40 H214 M246 40 H466 M178 40 A32 32 0 0 0 210 72" stroke="#2A323C" stroke-width="1" fill="none" opacity="0"/>
+  </g>
+  <text x="892" y="452" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2.8" fill="#5C6672">EX-01 · POCKET INTERFACE · CONCEPT ELEVATION</text>
+</svg>

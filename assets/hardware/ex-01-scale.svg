@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 640" role="img" aria-labelledby="t">
+  <title id="t">EX-01 scale comparison</title>
+  <desc>Outline comparison of the EX-01 concept against a car key, a coin, a wireless earbud case and a payment card.</desc>
+  <rect width="1400" height="640" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="20" font-weight="700" letter-spacing="0.06em" fill="#E8ECEF">EX-01 · SCALE COMPARISON</text>
+    <text x="48" y="84" font-size="12.5" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">OUTLINE COMPARISON AT 4 PX PER MM · POCKET OBJECTS SHOWN AS SILHOUETTES</text>
+    <rect x="48" y="100" width="1304" height="1" fill="#232A33"/>
+  </g>
+
+  <line x1="60" y1="500" x2="1340" y2="500" stroke="#2A323C" stroke-width="1" stroke-dasharray="5 6"/>
+
+  <!-- device 62 x 38 -->
+  <g transform="translate(112,252)">
+    <rect x="0" y="0" width="152" height="248" rx="47" fill="#151B22" stroke="#6F7A85" stroke-width="1.4"/>
+    <circle cx="76" cy="96" r="30" fill="none" stroke="#4C8DFF" stroke-width="2.2"/>
+    <circle cx="76" cy="96" r="24" fill="none" stroke="#3A434E" stroke-width="1"/>
+    <circle cx="76" cy="176" r="3" fill="#5C6672"/>
+  </g>
+  <g stroke="#4C8DFF" stroke-width="1" fill="none">
+    <path d="M112 236 H264 M112 230 V242 M264 230 V242"/>
+    <path d="M96 252 V500 M90 252 H102 M90 500 H102"/>
+  </g>
+  <text x="188" y="228" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="600" fill="#4C8DFF">38 MM</text>
+  <text x="84" y="376" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="600" fill="#4C8DFF" transform="rotate(-90 84 376)">62 MM</text>
+
+  <!-- car key -->
+  <g transform="translate(340,386)" fill="none" stroke="#4A5460" stroke-width="1.4">
+    <circle cx="34" cy="34" r="34"/>
+    <rect x="60" y="24" width="120" height="22" rx="10"/>
+    <path d="M150 46 V72 H162 V46 M172 46 V64 H184 V46"/>
+    <rect x="16" y="16" width="36" height="26" rx="6" stroke-width="1"/>
+  </g>
+
+  <!-- coin -->
+  <circle cx="588" cy="452" r="48" fill="none" stroke="#4A5460" stroke-width="1.4"/>
+  <circle cx="588" cy="452" r="38" fill="none" stroke="#2E3641" stroke-width="1"/>
+
+  <!-- earbud case -->
+  <g transform="translate(700,320)" fill="none" stroke="#4A5460" stroke-width="1.4">
+    <rect x="0" y="0" width="240" height="180" rx="52"/>
+    <path d="M0 96 H240" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="86" cy="52" r="20" stroke-width="1"/>
+    <circle cx="154" cy="52" r="20" stroke-width="1"/>
+  </g>
+
+  <!-- card -->
+  <g transform="translate(1000,284)" fill="none" stroke="#4A5460" stroke-width="1.4">
+    <rect x="0" y="0" width="342" height="216" rx="14"/>
+    <rect x="26" y="40" width="60" height="44" rx="6" stroke-width="1"/>
+    <path d="M26 150 H180 M26 172 H130" stroke-width="1"/>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" fill="#8C97A3" font-size="11.5" font-weight="600" letter-spacing="0.05em">
+    <text x="188" y="530" text-anchor="middle" fill="#C6CDD4">EX-01 · 62 × 38 × 14 MM</text>
+    <text x="420" y="530" text-anchor="middle">Car key and fob</text>
+    <text x="588" y="530" text-anchor="middle">Coin, Ø 24 MM</text>
+    <text x="820" y="530" text-anchor="middle">Earbud case, 60 × 45 MM</text>
+    <text x="1171" y="530" text-anchor="middle">Card, 85.6 × 54 MM</text>
+  </g>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" fill="#5C6672" font-size="10.5">
+    <text x="188" y="550" text-anchor="middle">design target</text>
+    <text x="420" y="550" text-anchor="middle">for pocket-companion reference</text>
+    <text x="588" y="550" text-anchor="middle">for thickness reference</text>
+    <text x="820" y="550" text-anchor="middle">carried in the same pocket</text>
+    <text x="1171" y="550" text-anchor="middle">flat pocket reference</text>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="600" font-size="11.5" fill="#8C97A3">The device is deliberately sized to the pocket-companion class: it shares a pocket with keys and a wallet rather than occupying it.</text>
+    <text x="48" y="620" font-size="10.5" fill="#5C6672">CONCEPT ILLUSTRATION · SILHOUETTES ARE SCHEMATIC; REFERENCE OBJECT DIMENSIONS ARE NOMINAL</text>
+  </g>
+</svg>

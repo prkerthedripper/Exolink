@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="t">
+  <title id="t">EX-01 rear elevation</title>
+  <desc>Rear elevation of the proposed EXOMIND Pocket Interface showing charging contacts, service fasteners, privacy switch and etched marking.</desc>
+  <defs>
+    <linearGradient id="rbody" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#1E252E"/>
+      <stop offset="0.5" stop-color="#12171D"/>
+      <stop offset="1" stop-color="#090C10"/>
+    </linearGradient>
+    <linearGradient id="rpad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6B7783"/>
+      <stop offset="1" stop-color="#39424D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="700" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="20" font-weight="700" letter-spacing="0.06em" fill="#E8ECEF">EX-01 · REAR ELEVATION</text>
+    <text x="48" y="84" font-size="12.5" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">CHARGING CONTACTS, SERVICE FASTENERS, PRIVACY SWITCH, IDENTIFICATION</text>
+    <rect x="48" y="100" width="904" height="1" fill="#232A33"/>
+  </g>
+
+  <rect x="348" y="112" width="304" height="496" rx="92" fill="url(#rbody)" stroke="#39424D" stroke-width="1.2"/>
+  <rect x="361" y="125" width="278" height="470" rx="80" fill="none" stroke="#2A323C" stroke-width="0.9" opacity="0.75"/>
+  <path d="M392 586 A72 72 0 0 0 486 610" fill="none" stroke="#E8ECEF" stroke-width="3" opacity="0.06" stroke-linecap="round"/>
+
+  <rect x="440" y="198" width="120" height="86" rx="20" fill="none" stroke="#2E3641" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="470" cy="241" r="11" fill="url(#rpad)" stroke="#0A0E13" stroke-width="1"/>
+  <circle cx="530" cy="241" r="11" fill="url(#rpad)" stroke="#0A0E13" stroke-width="1"/>
+  <circle cx="470" cy="257" r="4.2" fill="#06090C" stroke="#4A5460" stroke-width="0.7"/>
+  <circle cx="530" cy="257" r="4.2" fill="#06090C" stroke="#4A5460" stroke-width="0.7"/>
+  <text x="500" y="302" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#5C6672">POGO PADS</text>
+
+  <g fill="none" stroke="#39424D" stroke-width="1.2">
+    <circle cx="392" cy="392" r="7"/>
+    <circle cx="608" cy="392" r="7"/>
+    <path d="M388 392 H396 M392 388 V396" stroke-width="0.9"/>
+    <path d="M604 392 H612 M608 388 V396" stroke-width="0.9"/>
+  </g>
+  <text x="500" y="396" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="0.18em" fill="#5C6672">TORX T4 · SERVICE</text>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" fill="#4A5460">
+    <text x="500" y="470" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="0.30em">EXOMIND</text>
+    <text x="500" y="490" text-anchor="middle" font-size="9" font-weight="600" letter-spacing="0.24em">EX-01 · CONCEPT · NOT FOR SALE</text>
+    <text x="500" y="508" text-anchor="middle" font-size="8" font-weight="500" letter-spacing="0.20em">SN-0000-0000</text>
+  </g>
+
+  <g transform="translate(654,300)">
+    <rect x="0" y="0" width="26" height="88" rx="13" fill="#10151B" stroke="#4A5460" stroke-width="1.2"/>
+    <rect x="6" y="10" width="14" height="42" rx="7" fill="#2A323C" stroke="#5C6672" stroke-width="1"/>
+    <circle cx="13" cy="70" r="5" fill="none" stroke="#E5484D" stroke-width="1.4"/>
+    <path d="M13 70 L13 70" stroke="#E5484D" stroke-width="2"/>
+  </g>
+  <path d="M654 344 H630" stroke="#3A434E" stroke-width="1"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="694" y="330" font-size="12" fill="#C6CDD4">Privacy switch</text>
+    <text x="694" y="348" font-size="11" fill="#6F7A85">mechanically cuts microphone</text>
+    <text x="694" y="364" font-size="11" fill="#6F7A85">bias; state is readable by</text>
+    <text x="694" y="380" font-size="11" fill="#6F7A85">firmware and shown in the UI</text>
+    <text x="694" y="404" font-size="11" fill="#E5484D" letter-spacing="0.04em">RED DOT = MUTED</text>
+  </g>
+
+  <g stroke="#5C6672" stroke-width="1" fill="none">
+    <path d="M500 284 V284"/>
+    <path d="M440 241 H340"/>
+    <path d="M560 284 H640"/>
+  </g>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" fill="#6F7A85" font-size="11">
+    <text x="196" y="237" text-anchor="end">Cradle contacts,</text>
+    <text x="196" y="253" text-anchor="end">gold-plated, 1 mm pitch</text>
+    <text x="196" y="274" text-anchor="end">no exposed pad on the</text>
+    <text x="196" y="290" text-anchor="end">user-facing front face</text>
+  </g>
+
+  <text x="48" y="670" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="500" letter-spacing="0.06em" fill="#5C6672">CONCEPT ILLUSTRATION · FEATURE PLACEMENT IS PROPOSED AND SUBJECT TO CHANGE</text>
+</svg>

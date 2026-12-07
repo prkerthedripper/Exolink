@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Proposed everyday planning workflow: request, retrieve calendar and tasks, propose schedule, approval, write calendar">
+  <defs>
+    <marker id="dh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4C8DFF"/>
+    </marker>
+    <marker id="dhm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F5A524"/>
+    </marker>
+    <marker id="dhg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3DDC97"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="40" y="46" fill="#E8ECEF" font-size="18" letter-spacing="0.04em" font-weight="600">EVERYDAY ASSISTANCE — PLANNING THE WEEK</text>
+    <text x="40" y="72" fill="#9AA4AE" font-size="12.5" letter-spacing="0.02em">Objective: "Look at my week and tell me where the trouble is."</text>
+
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="75" y="140" width="170" height="110" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="160" y="185" fill="#E8ECEF">Request</text>
+      <text x="160" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">push to talk</text>
+
+      <rect x="295" y="140" width="170" height="110" rx="12" fill="#151A21" stroke="#7C8CFF"/>
+      <text x="380" y="178" fill="#E8ECEF">Retrieve</text>
+      <text x="380" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">calendar · tasks</text>
+      <text x="380" y="212" fill="#9AA4AE" font-size="10.5" font-weight="400">L0 read</text>
+
+      <rect x="515" y="140" width="170" height="110" rx="12" fill="#151A21" stroke="#4C8DFF"/>
+      <text x="600" y="178" fill="#E8ECEF">Propose schedule</text>
+      <text x="600" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">draft only</text>
+      <text x="600" y="212" fill="#9AA4AE" font-size="10.5" font-weight="400">L1</text>
+
+      <rect x="735" y="140" width="170" height="110" rx="12" fill="#151A21" stroke="#F5A524"/>
+      <text x="820" y="178" fill="#F5A524">Approval</text>
+      <text x="820" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">per change · L2</text>
+      <text x="820" y="212" fill="#9AA4AE" font-size="10.5" font-weight="400">on phone</text>
+
+      <rect x="955" y="140" width="170" height="110" rx="12" fill="#151A21" stroke="#3DDC97"/>
+      <text x="1040" y="178" fill="#E8ECEF">Write calendar</text>
+      <text x="1040" y="196" fill="#9AA4AE" font-size="10.5" font-weight="400">accepted items</text>
+      <text x="1040" y="212" fill="#9AA4AE" font-size="10.5" font-weight="400">only</text>
+    </g>
+
+    <g stroke="#4C8DFF" stroke-width="1.5">
+      <line x1="247" y1="195" x2="291" y2="195" marker-end="url(#dh)"/>
+      <line x1="467" y1="195" x2="511" y2="195" marker-end="url(#dh)"/>
+    </g>
+    <line x1="687" y1="195" x2="731" y2="195" stroke="#F5A524" stroke-width="1.5" marker-end="url(#dhm)"/>
+    <line x1="907" y1="195" x2="951" y2="195" stroke="#3DDC97" stroke-width="1.5" marker-end="url(#dhg)"/>
+
+    <g fill="#9AA4AE" font-size="10" text-anchor="middle">
+      <text x="269" y="185">audio</text>
+      <text x="489" y="185">context</text>
+      <text x="709" y="185">diff</text>
+      <text x="929" y="185">token</text>
+    </g>
+
+    <g font-size="10.5" fill="#9AA4AE">
+      <text x="40" y="292">A proposed schedule is data, not an action. Each accepted change is written separately under its own approval token, so a misread request cannot quietly rewrite a whole week.</text>
+      <text x="40" y="312">Declined items stay visible in the Control Center as suggestions, because a plan the user rejected is still useful evidence about their preferences.</text>
+    </g>
+
+    <line x1="40" y1="352" x2="1160" y2="352" stroke="#232A33" stroke-width="1"/>
+    <text x="40" y="380" fill="#6B7684" font-size="10.5">Proposed flow. No component exists; no behavior has been implemented, measured, or tested.</text>
+  </g>
+</svg>

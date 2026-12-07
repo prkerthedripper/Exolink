@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 880" role="img" aria-labelledby="t d">
+  <title id="t">EXOMIND Control Center interface concept</title>
+  <desc>Proposed desktop Control Center showing an active task, a pending approval, device status, connected services and memory usage.</desc>
+  <rect width="1400" height="880" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="21" font-weight="700" letter-spacing="0.05em" fill="#E8ECEF">EXOMIND · CONTROL CENTER</text>
+    <text x="48" y="84" font-size="12" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">PROPOSED INTERFACE CONCEPT · DESKTOP · EVERY ACTION SHOWN WITH ITS PERMISSION LEVEL</text>
+    <rect x="48" y="100" width="1252" height="1" fill="#232A33"/>
+  </g>
+
+  <!-- window -->
+  <rect x="72" y="122" width="1204" height="700" rx="12" fill="#0B0E12" stroke="#2A323C"/>
+  <rect x="72" y="122" width="1204" height="38" rx="12" fill="#12161C"/>
+  <path d="M72 160 H1276" stroke="#2A323C" stroke-width="1"/>
+  <g fill="#39424D">
+    <circle cx="96" cy="141" r="4.5"/><circle cx="112" cy="141" r="4.5"/><circle cx="128" cy="141" r="4.5"/>
+  </g>
+  <text x="154" y="146" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#6F7A85">EXOMIND CONTROL CENTER</text>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9.5" fill="#5C6672">
+    <rect x="1130" y="130" width="76" height="20" rx="10" fill="#0F2A22" stroke="#3DDC97"/>
+    <circle cx="1143" cy="140" r="3" fill="#3DDC97"/>
+    <text x="1153" y="144" fill="#3DDC97" font-weight="700" letter-spacing="0.06em">LOCAL</text>
+  </g>
+
+  <!-- nav -->
+  <path d="M72 160 V810 H292 V160" fill="#0E1218"/>
+  <path d="M292 160 V810" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11">
+    <rect x="86" y="184" width="192" height="30" rx="7" fill="#151A21" stroke="#2A323C"/>
+    <rect x="86" y="184" width="3" height="30" rx="1.5" fill="#4C8DFF"/>
+    <text x="104" y="203" fill="#E8ECEF" font-weight="600">Tasks</text>
+    <text x="104" y="237" fill="#8C97A3">Approvals</text>
+    <rect x="222" y="225" width="44" height="16" rx="8" fill="#3A2A10" stroke="#F5A524"/>
+    <text x="244" y="236" text-anchor="middle" font-size="9" fill="#F5A524" font-weight="700">1</text>
+    <text x="104" y="269" fill="#8C97A3">Memory</text>
+    <text x="104" y="301" fill="#8C97A3">Services</text>
+    <text x="104" y="333" fill="#8C97A3">Devices</text>
+    <text x="104" y="365" fill="#8C97A3">Audit log</text>
+    <text x="104" y="397" fill="#8C97A3">Settings</text>
+    <path d="M86 424 H266" stroke="#232A33"/>
+    <text x="104" y="450" font-size="9.5" font-weight="600" letter-spacing="0.10em" fill="#5C6672">SENTINEL</text>
+    <text x="104" y="474" fill="#8C97A3">Policy level</text>
+    <text x="256" y="474" text-anchor="end" fill="#C6CDD4">Level 2 max</text>
+    <text x="104" y="500" fill="#8C97A3">Kill switch</text>
+    <rect x="196" y="488" width="60" height="18" rx="9" fill="none" stroke="#E5484D"/>
+    <text x="226" y="501" text-anchor="middle" font-size="8.5" fill="#E5484D" font-weight="700">STOP ALL</text>
+  </g>
+
+  <!-- main: active task -->
+  <rect x="316" y="184" width="580" height="336" rx="10" fill="#151A21" stroke="#2A323C"/>
+  <text x="340" y="212" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">ACTIVE TASK</text>
+  <text x="340" y="240" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#E8ECEF">Draft research summary from HIST-214 folder</text>
+  <text x="340" y="262" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#8C97A3">Requested by voice, 14 minutes ago · 6 sources · permission ceiling Level 1</text>
+  <rect x="340" y="276" width="532" height="4" rx="2" fill="#1E252E"/>
+  <rect x="340" y="276" width="356" height="4" rx="2" fill="#4C8DFF"/>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5">
+    <circle cx="348" cy="308" r="5" fill="#3DDC97"/>
+    <text x="362" y="312" fill="#8C97A3">Located 6 documents in the authorized folder</text>
+    <circle cx="348" cy="338" r="5" fill="#3DDC97"/>
+    <text x="362" y="342" fill="#8C97A3">Read assignment requirements, cited in draft</text>
+    <circle cx="348" cy="368" r="5" fill="#3DDC97"/>
+    <text x="362" y="372" fill="#8C97A3">Ranked sources and built an outline</text>
+    <circle cx="348" cy="398" r="5" fill="#F5A524"/>
+    <text x="362" y="402" fill="#C6CDD4">Writing draft to the shared folder</text>
+    <rect x="510" y="391" width="70" height="16" rx="8" fill="#3A2A10" stroke="#F5A524"/>
+    <text x="545" y="403" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F5A524">LEVEL 1</text>
+    <circle cx="348" cy="428" r="5" fill="none" stroke="#39424D" stroke-width="1.4"/>
+    <text x="362" y="432" fill="#5C6672">Verify citations, then report</text>
+    <circle cx="348" cy="458" r="5" fill="none" stroke="#39424D" stroke-width="1.4"/>
+    <text x="362" y="462" fill="#5C6672">Commit outcome to memory</text>
+  </g>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="340" y="480" width="120" height="24" rx="6" fill="#1B2129" stroke="#39424D"/>
+    <text x="400" y="496" text-anchor="middle" font-size="9.5" fill="#C6CDD4">View plan</text>
+    <rect x="470" y="480" width="110" height="24" rx="6" fill="#1B2129" stroke="#39424D"/>
+    <text x="525" y="496" text-anchor="middle" font-size="9.5" fill="#C6CDD4">Cancel</text>
+    <text x="872" y="496" text-anchor="end" font-size="9.5" fill="#5C6672">Elapsed 14:02</text>
+  </g>
+
+  <!-- approvals -->
+  <rect x="316" y="540" width="580" height="152" rx="10" fill="#151A21" stroke="#2A323C"/>
+  <text x="340" y="568" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">PENDING APPROVAL</text>
+  <rect x="340" y="582" width="532" height="92" rx="8" fill="#12161C" stroke="#6B5220"/>
+  <text x="358" y="606" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#E8ECEF">Write 3 events to your calendar</text>
+  <text x="358" y="626" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8C97A3">Scope: this week only · visible to invitees · expires in 9 minutes</text>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="358" y="638" width="104" height="24" rx="6" fill="#4C8DFF"/>
+    <text x="410" y="654" text-anchor="middle" font-size="9.5" font-weight="700" fill="#06101F">Approve once</text>
+    <rect x="472" y="638" width="70" height="24" rx="6" fill="none" stroke="#39424D"/>
+    <text x="507" y="654" text-anchor="middle" font-size="9.5" fill="#8C97A3">Deny</text>
+    <text x="856" y="654" text-anchor="end" font-size="9" font-weight="700" fill="#F5A524">LEVEL 2</text>
+  </g>
+
+  <!-- right rail -->
+  <rect x="916" y="184" width="336" height="152" rx="10" fill="#151A21" stroke="#2A323C"/>
+  <text x="940" y="212" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">DEVICE</text>
+  <text x="940" y="240" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" fill="#E8ECEF">EX-01 · Pocket Interface</text>
+  <circle cx="952" cy="266" r="4" fill="#3DDC97"/>
+  <text x="964" y="270" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8C97A3">Connected over BLE · 68 % battery</text>
+  <text x="940" y="292" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8C97A3">Microphone: active only while key held</text>
+  <text x="940" y="312" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8C97A3">Privacy switch: off</text>
+
+  <rect x="916" y="352" width="336" height="152" rx="10" fill="#151A21" stroke="#2A323C"/>
+  <text x="940" y="380" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">CONNECTED SERVICES</text>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10">
+    <text x="940" y="408" fill="#C6CDD4">Calendar</text><text x="1180" y="408" font-size="9" font-weight="700" fill="#F5A524">LEVEL 2</text>
+    <text x="940" y="432" fill="#C6CDD4">Mail (read only)</text><text x="1180" y="432" font-size="9" font-weight="700" fill="#4C8DFF">LEVEL 0</text>
+    <text x="940" y="456" fill="#C6CDD4">Local files</text><text x="1180" y="456" font-size="9" font-weight="700" fill="#4C8DFF">LEVEL 1</text>
+    <text x="940" y="480" fill="#C6CDD4">Code hosting</text><text x="1180" y="480" font-size="9" font-weight="700" fill="#F5A524">LEVEL 2</text>
+  </g>
+  <text x="940" y="496" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9" fill="#5C6672">4 of 4 providers · revoke per service</text>
+
+  <rect x="916" y="520" width="336" height="172" rx="10" fill="#151A21" stroke="#2A323C"/>
+  <text x="940" y="548" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">MEMORY</text>
+  <text x="940" y="576" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8C97A3">1,284 records · 3 categories paused</text>
+  <g stroke="#232A33" stroke-width="1"><path d="M940 590 H1228"/></g>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10">
+    <text x="940" y="612" fill="#8C97A3">Preferences</text><text x="1228" y="612" text-anchor="end" fill="#C6CDD4">212</text>
+    <text x="940" y="634" fill="#8C97A3">Active projects</text><text x="1228" y="634" text-anchor="end" fill="#C6CDD4">48</text>
+    <text x="940" y="656" fill="#8C97A3">Task history</text><text x="1228" y="656" text-anchor="end" fill="#C6CDD4">904</text>
+    <text x="940" y="678" fill="#8C97A3">Documents</text><text x="1228" y="678" text-anchor="end" fill="#C6CDD4">120</text>
+  </g>
+
+  <!-- audit strip -->
+  <rect x="316" y="708" width="936" height="86" rx="10" fill="#151A21" stroke="#2A323C"/>
+  <text x="340" y="734" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">AUDIT · LAST THREE EVENTS</text>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8C97A3">
+    <text x="340" y="758">14:04:11 · fs.read · 6 files · allowed by user grant · Level 0</text>
+    <text x="340" y="776">14:06:02 · doc.write_draft · ICU-214-outline.md · allowed by policy · Level 1</text>
+    <text x="340" y="794" fill="#F5A524">14:09:47 · calendar.write · 3 events · approval requested · not yet executed</text>
+  </g>
+
+  <text x="48" y="852" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.05em" fill="#5C6672">INTERFACE CONCEPT · LAYOUT AND CONTENT ARE PROPOSALS; NO APPLICATION HAS BEEN BUILT</text>
+</svg>

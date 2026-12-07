@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="t d">
+  <title id="t">EXOMIND Mobile Bridge interface concept</title>
+  <desc>Two proposed phone screens: device connection and audio routing, and the active task list with approval entry point.</desc>
+  <rect width="1200" height="860" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="21" font-weight="700" letter-spacing="0.05em" fill="#E8ECEF">EXOMIND · MOBILE BRIDGE</text>
+    <text x="48" y="84" font-size="12" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">PROPOSED PHONE INTERFACE · CONNECTION, AUDIO ROUTING, TASK STATE AND APPROVALS</text>
+    <rect x="48" y="100" width="1104" height="1" fill="#232A33"/>
+  </g>
+
+  <!-- phone 1 -->
+  <g>
+    <rect x="120" y="130" width="380" height="660" rx="42" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+    <rect x="132" y="142" width="356" height="636" rx="34" fill="#0B0E12"/>
+    <rect x="272" y="152" width="76" height="8" rx="4" fill="#1E252E"/>
+    <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+      <text x="156" y="196" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">CONNECTION</text>
+      <text x="156" y="222" font-size="16" font-weight="700" fill="#E8ECEF">EX-01</text>
+      <text x="156" y="242" font-size="10" fill="#8C97A3">Paired · bonded · this phone only</text>
+
+      <rect x="156" y="260" width="308" height="96" rx="10" fill="#12161C" stroke="#2A323C"/>
+      <circle cx="184" cy="292" r="5" fill="#3DDC97"/>
+      <text x="198" y="296" font-size="11" font-weight="600" fill="#C6CDD4">Bluetooth link</text>
+      <text x="198" y="314" font-size="9.5" fill="#8C97A3">−62 dBm · encrypted · 1 device</text>
+      <text x="184" y="340" font-size="9.5" fill="#8C97A3">Battery 68 % · 11 h estimated</text>
+
+      <text x="156" y="390" font-size="9.5" font-weight="700" letter-spacing="0.12em" fill="#5C6672">AUDIO ROUTING</text>
+      <rect x="156" y="404" width="308" height="34" rx="8" fill="#151A21" stroke="#39424D"/>
+      <text x="172" y="425" font-size="10.5" fill="#C6CDD4">Phone microphone</text>
+      <circle cx="446" cy="421" r="5" fill="#4C8DFF"/>
+      <rect x="156" y="446" width="308" height="34" rx="8" fill="#151A21" stroke="#2A323C"/>
+      <text x="172" y="467" font-size="10.5" fill="#8C97A3">Wireless earbuds</text>
+      <circle cx="446" cy="463" r="5" fill="none" stroke="#39424D"/>
+      <text x="156" y="502" font-size="9" fill="#5C6672">The device captures; the phone transcribes.</text>
+      <text x="156" y="518" font-size="9" fill="#5C6672">Audio never leaves the phone before processing</text>
+      <text x="156" y="534" font-size="9" fill="#5C6672">consent is confirmed.</text>
+
+      <text x="156" y="566" font-size="9.5" font-weight="700" letter-spacing="0.12em" fill="#5C6672">PRIVACY</text>
+      <rect x="156" y="580" width="308" height="56" rx="10" fill="#12161C" stroke="#2A323C"/>
+      <text x="172" y="604" font-size="10.5" fill="#C6CDD4">Microphone indicator always visible</text>
+      <text x="172" y="622" font-size="9.5" fill="#8C97A3">Physical switch state mirrored here</text>
+      <rect x="156" y="648" width="308" height="34" rx="8" fill="#1B2129" stroke="#39424D"/>
+      <text x="310" y="669" text-anchor="middle" font-size="10" fill="#C6CDD4">Unpair device</text>
+      <rect x="156" y="700" width="308" height="4" rx="2" fill="#39424D"/>
+    </g>
+  </g>
+
+  <!-- phone 2 -->
+  <g>
+    <rect x="560" y="130" width="380" height="660" rx="42" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+    <rect x="572" y="142" width="356" height="636" rx="34" fill="#0B0E12"/>
+    <rect x="712" y="152" width="76" height="8" rx="4" fill="#1E252E"/>
+    <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+      <text x="596" y="196" font-size="9.5" font-weight="700" letter-spacing="0.14em" fill="#5C6672">TASKS</text>
+      <text x="596" y="222" font-size="16" font-weight="700" fill="#E8ECEF">Today</text>
+      <text x="596" y="242" font-size="10" fill="#8C97A3">2 active · 1 needs you</text>
+
+      <rect x="596" y="260" width="308" height="104" rx="10" fill="#12161C" stroke="#6B5220"/>
+      <text x="612" y="284" font-size="11" font-weight="700" fill="#E8ECEF">Write 3 events to calendar</text>
+      <text x="612" y="302" font-size="9.5" fill="#8C97A3">Week of December 7 · 3 events</text>
+      <rect x="612" y="312" width="86" height="18" rx="9" fill="#3A2A10" stroke="#F5A524"/>
+      <text x="655" y="325" text-anchor="middle" font-size="8.5" font-weight="700" fill="#F5A524">APPROVE · L2</text>
+      <text x="888" y="325" text-anchor="end" font-size="9" fill="#5C6672">9 min</text>
+
+      <rect x="596" y="376" width="308" height="72" rx="10" fill="#12161C" stroke="#2A323C"/>
+      <text x="612" y="400" font-size="11" font-weight="700" fill="#C6CDD4">Draft research summary</text>
+      <text x="612" y="418" font-size="9.5" fill="#8C97A3">Running · 14 min · Level 1</text>
+      <rect x="612" y="428" width="276" height="3" rx="1.5" fill="#1E252E"/>
+      <rect x="612" y="428" width="168" height="3" rx="1.5" fill="#4C8DFF"/>
+
+      <rect x="596" y="460" width="308" height="72" rx="10" fill="#12161C" stroke="#2A323C"/>
+      <text x="612" y="484" font-size="11" font-weight="700" fill="#C6CDD4">Organize downloads folder</text>
+      <text x="612" y="502" font-size="9.5" fill="#8C97A3">Completed 11:42 · 42 files moved</text>
+      <circle cx="884" cy="494" r="5" fill="#3DDC97"/>
+
+      <text x="596" y="562" font-size="9.5" font-weight="700" letter-spacing="0.12em" fill="#5C6672">BACKGROUND</text>
+      <rect x="596" y="576" width="308" height="60" rx="10" fill="#12161C" stroke="#2A323C"/>
+      <text x="612" y="600" font-size="10.5" fill="#C6CDD4">1 task continues while disconnected</text>
+      <text x="612" y="618" font-size="9.5" fill="#8C97A3">Notification will arrive on completion</text>
+
+      <rect x="596" y="656" width="308" height="42" rx="10" fill="#1B2129" stroke="#39424D"/>
+      <text x="750" y="682" text-anchor="middle" font-size="10.5" fill="#C6CDD4">Hold key or tap to speak</text>
+    </g>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <g stroke="#3A434E" stroke-width="1" fill="none">
+      <path d="M966 292 H1030"/>
+      <path d="M966 676 H1010"/>
+    </g>
+    <text x="1038" y="288" font-size="10.5" font-weight="600" fill="#C6CDD4">Trust anchor</text>
+    <text x="1038" y="306" font-size="10" fill="#6F7A85">Session tokens are held here,</text>
+    <text x="1038" y="322" font-size="10" fill="#6F7A85">never on the device.</text>
+    <text x="1018" y="672" font-size="10.5" font-weight="600" fill="#C6CDD4">Voice or touch</text>
+    <text x="1018" y="690" font-size="10" fill="#6F7A85">The phone is a fallback</text>
+    <text x="1018" y="706" font-size="10" fill="#6F7A85">when the key is unreachable.</text>
+  </g>
+
+  <text x="48" y="830" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.05em" fill="#5C6672">INTERFACE CONCEPT · SCREENS ARE PROPOSALS; NO MOBILE APPLICATION HAS BEEN BUILT</text>
+</svg>

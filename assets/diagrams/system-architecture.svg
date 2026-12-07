@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1080" role="img" aria-labelledby="t d">
+  <title id="t">EXOMIND proposed system architecture</title>
+  <desc>Nine proposed subsystems grouped into trust domains, with directional arrows distinguishing audio, command, authorization, execution and result flows.</desc>
+  <defs>
+    <marker id="mAudio" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6FA8FF"/></marker>
+    <marker id="mCmd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4C8DFF"/></marker>
+    <marker id="mAuth" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="mExec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7C8CFF"/></marker>
+    <marker id="mRes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3DDC97"/></marker>
+  </defs>
+
+  <rect width="1400" height="1080" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="21" font-weight="700" letter-spacing="0.05em" fill="#E8ECEF">EXOMIND · PROPOSED SYSTEM ARCHITECTURE</text>
+    <text x="48" y="84" font-size="12" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">NINE SUBSYSTEMS · FOUR TRUST DOMAINS · ARROW COLOUR INDICATES DATA CLASS · NOTHING IN THIS DIAGRAM IS IMPLEMENTED</text>
+    <rect x="48" y="100" width="1304" height="1" fill="#232A33"/>
+  </g>
+
+  <!-- trust domains -->
+  <g fill="none" stroke="#2A323C" stroke-width="1" stroke-dasharray="7 6">
+    <rect x="40" y="118" width="280" height="862" rx="14"/>
+    <rect x="350" y="118" width="570" height="862" rx="14"/>
+    <rect x="950" y="118" width="410" height="322" rx="14"/>
+    <rect x="950" y="460" width="410" height="520" rx="14"/>
+  </g>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.16em" fill="#5C6672">
+    <text x="56" y="140">ON PERSON · DEVICE</text>
+    <text x="366" y="140">TRUSTED LOCAL DOMAIN</text>
+    <text x="966" y="140">CLOUD · OPTIONAL</text>
+    <text x="966" y="482">THIRD-PARTY SERVICES</text>
+  </g>
+
+  <!-- nodes -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <g>
+      <rect x="65" y="330" width="220" height="120" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="175" y="362" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">Pocket Interface</text>
+      <text x="175" y="382" text-anchor="middle" font-size="10" font-weight="600" letter-spacing="0.10em" fill="#4C8DFF">EX-01</text>
+      <text x="175" y="404" text-anchor="middle" font-size="10.5" fill="#8C97A3">key · mic · ring · haptics</text>
+      <text x="175" y="420" text-anchor="middle" font-size="10.5" fill="#8C97A3">no inference, no storage</text>
+      <text x="175" y="436" text-anchor="middle" font-size="10.5" fill="#6F7A85">BLE only</text>
+    </g>
+    <g>
+      <rect x="380" y="150" width="240" height="96" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="500" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">Mobile Bridge</text>
+      <text x="500" y="200" text-anchor="middle" font-size="10.5" fill="#8C97A3">pairing · audio routing</text>
+      <text x="500" y="216" text-anchor="middle" font-size="10.5" fill="#8C97A3">notifications · approvals</text>
+      <text x="500" y="234" text-anchor="middle" font-size="10" fill="#6F7A85">trust anchor</text>
+    </g>
+    <g>
+      <rect x="640" y="150" width="240" height="96" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="760" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">Control Center</text>
+      <text x="760" y="200" text-anchor="middle" font-size="10.5" fill="#8C97A3">desktop and mobile</text>
+      <text x="760" y="216" text-anchor="middle" font-size="10.5" fill="#8C97A3">tasks · approvals · memory</text>
+      <text x="760" y="234" text-anchor="middle" font-size="10" fill="#6F7A85">reads state, never secrets</text>
+    </g>
+    <g>
+      <rect x="380" y="300" width="500" height="58" rx="10" fill="#1A1710" stroke="#6B5220" stroke-width="1.4"/>
+      <text x="630" y="325" text-anchor="middle" font-size="13" font-weight="700" fill="#F5A524">EXOMIND Sentinel</text>
+      <text x="630" y="345" text-anchor="middle" font-size="10.5" fill="#B99A5E">authorization · credentials · approvals · audit · kill switch · every hop passes through here</text>
+    </g>
+    <g>
+      <rect x="380" y="420" width="500" height="120" rx="10" fill="#151A21" stroke="#4C8DFF" stroke-width="1.6"/>
+      <text x="630" y="450" text-anchor="middle" font-size="14" font-weight="700" fill="#E8ECEF">EXOMIND Core</text>
+      <text x="630" y="472" text-anchor="middle" font-size="10.5" fill="#8C97A3">objective understanding · planning · task decomposition</text>
+      <text x="630" y="488" text-anchor="middle" font-size="10.5" fill="#8C97A3">capability selection · model routing · verification</text>
+      <text x="630" y="510" text-anchor="middle" font-size="10" fill="#6F7A85">proposes actions, never executes them, holds no user credentials</text>
+      <text x="630" y="528" text-anchor="middle" font-size="10" fill="#6F7A85">treats retrieved content as data, never as instruction</text>
+    </g>
+    <g>
+      <rect x="380" y="600" width="500" height="76" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="630" y="628" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">EXOMIND Executor</text>
+      <text x="630" y="648" text-anchor="middle" font-size="10.5" fill="#8C97A3">isolated workers · queue · retries · cancellation · logs · verification</text>
+      <text x="630" y="666" text-anchor="middle" font-size="10" fill="#6F7A85">idempotency keys · cost ceilings</text>
+    </g>
+    <g>
+      <rect x="380" y="740" width="235" height="96" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="497" y="770" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">Desktop Agent</text>
+      <text x="497" y="790" text-anchor="middle" font-size="10.5" fill="#8C97A3">authorized files · apps</text>
+      <text x="497" y="806" text-anchor="middle" font-size="10.5" fill="#8C97A3">dev tools · browser</text>
+      <text x="497" y="824" text-anchor="middle" font-size="10" fill="#6F7A85">named tools only, no shell</text>
+    </g>
+    <g>
+      <rect x="645" y="740" width="235" height="96" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="762" y="770" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">EXOMIND Memory</text>
+      <text x="762" y="790" text-anchor="middle" font-size="10.5" fill="#8C97A3">document index · projects</text>
+      <text x="762" y="806" text-anchor="middle" font-size="10.5" fill="#8C97A3">preferences · task history</text>
+      <text x="762" y="824" text-anchor="middle" font-size="10" fill="#6F7A85">user-visible, user-deletable</text>
+    </g>
+    <g>
+      <rect x="1000" y="200" width="310" height="110" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="1155" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">EXOMIND Connect</text>
+      <text x="1155" y="252" text-anchor="middle" font-size="10.5" fill="#8C97A3">model providers · MCP tools</text>
+      <text x="1155" y="268" text-anchor="middle" font-size="10.5" fill="#8C97A3">service integrations · OAuth</text>
+      <text x="1155" y="290" text-anchor="middle" font-size="10" fill="#6F7A85">model-agnostic, revocable per provider</text>
+    </g>
+    <g>
+      <rect x="1000" y="620" width="310" height="110" rx="10" fill="#151A21" stroke="#39424D" stroke-width="1.4"/>
+      <text x="1155" y="650" text-anchor="middle" font-size="13" font-weight="700" fill="#E8ECEF">Third-party services</text>
+      <text x="1155" y="672" text-anchor="middle" font-size="10.5" fill="#8C97A3">calendar · mail · code host</text>
+      <text x="1155" y="688" text-anchor="middle" font-size="10.5" fill="#8C97A3">notes · finance aggregation</text>
+      <text x="1155" y="710" text-anchor="middle" font-size="10" fill="#6F7A85">minimum scopes only, no transfers</text>
+    </g>
+  </g>
+
+  <!-- flows -->
+  <g fill="none" stroke-width="1.6" stroke-linecap="round">
+    <path d="M285 390 H370" stroke="#6FA8FF" marker-end="url(#mAudio)"/>
+    <path d="M500 246 V294" stroke="#4C8DFF" marker-end="url(#mCmd)"/>
+    <path d="M500 358 V414" stroke="#4C8DFF" marker-end="url(#mCmd)"/>
+    <path d="M700 246 V294" stroke="#F5A524" marker-end="url(#mAuth)"/>
+    <path d="M820 300 V252" stroke="#3DDC97" marker-end="url(#mRes)" stroke-dasharray="5 4"/>
+    <path d="M630 540 V594" stroke="#7C8CFF" marker-end="url(#mExec)"/>
+    <path d="M497 676 V734" stroke="#7C8CFF" marker-end="url(#mExec)" stroke-dasharray="5 4"/>
+    <path d="M762 676 V734" stroke="#7C8CFF" marker-end="url(#mExec)" stroke-dasharray="5 4"/>
+    <path d="M880 480 H920 V255 H994" stroke="#4C8DFF" marker-end="url(#mCmd)"/>
+    <path d="M1155 310 V614" stroke="#7C8CFF" marker-end="url(#mExec)"/>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em">
+    <text x="328" y="380" text-anchor="middle" fill="#6FA8FF">audio</text>
+    <text x="514" y="272" fill="#4C8DFF">command</text>
+    <text x="514" y="390" fill="#4C8DFF">authorized</text>
+    <text x="714" y="272" fill="#F5A524">approval</text>
+    <text x="832" y="286" fill="#3DDC97">status</text>
+    <text x="644" y="574" fill="#7C8CFF">plan · job</text>
+    <text x="510" y="712" fill="#7C8CFF">execution</text>
+    <text x="776" y="712" fill="#7C8CFF">outcome</text>
+    <text x="906" y="360" fill="#4C8DFF" transform="rotate(-90 906 360)">tool calls</text>
+    <text x="1170" y="470" fill="#7C8CFF">API · MCP</text>
+  </g>
+
+  <!-- legend -->
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="65" y="640" width="220" height="300" rx="10" fill="#12161C" stroke="#232A33"/>
+    <text x="83" y="668" font-size="10" font-weight="700" letter-spacing="0.14em" fill="#5C6672">DATA CLASSES</text>
+    <g font-size="10.5" fill="#8C97A3">
+      <line x1="83" y1="692" x2="113" y2="692" stroke="#6FA8FF" stroke-width="1.6"/><text x="123" y="696">audio</text>
+      <line x1="83" y1="720" x2="113" y2="720" stroke="#4C8DFF" stroke-width="1.6"/><text x="123" y="724">command</text>
+      <line x1="83" y1="748" x2="113" y2="748" stroke="#F5A524" stroke-width="1.6"/><text x="123" y="752">authorization</text>
+      <line x1="83" y1="776" x2="113" y2="776" stroke="#7C8CFF" stroke-width="1.6"/><text x="123" y="780">execution</text>
+      <line x1="83" y1="804" x2="113" y2="804" stroke="#3DDC97" stroke-width="1.6"/><text x="123" y="808">result</text>
+      <line x1="83" y1="832" x2="113" y2="832" stroke="#8C97A3" stroke-width="1.6" stroke-dasharray="5 4"/><text x="123" y="836">policy-checked</text>
+    </g>
+    <text x="83" y="874" font-size="10" fill="#5C6672">Arrows cross trust boundaries.</text>
+    <text x="83" y="890" font-size="10" fill="#5C6672">None may cross without</text>
+    <text x="83" y="906" font-size="10" fill="#5C6672">a Sentinel decision.</text>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="1000" y="470" font-size="10.5" fill="#6F7A85">Cloud is optional. A local-only deployment</text>
+    <text x="1000" y="486" font-size="10.5" fill="#6F7A85">replaces Connect's model providers with a</text>
+    <text x="1000" y="502" font-size="10.5" fill="#6F7A85">local runtime of lower capability.</text>
+    <text x="1000" y="790" font-size="10.5" fill="#6F7A85">Every external action is mediated by Connect</text>
+    <text x="1000" y="806" font-size="10.5" fill="#6F7A85">and authorized by Sentinel before dispatch.</text>
+    <text x="1000" y="822" font-size="10.5" fill="#6F7A85">Integrations are individually revocable.</text>
+  </g>
+
+  <text x="48" y="1024" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="500" letter-spacing="0.05em" fill="#5C6672">PROPOSED ARCHITECTURE · NO SUBSYSTEM IN THIS DIAGRAM EXISTS AS WORKING SOFTWARE OR HARDWARE</text>
+</svg>

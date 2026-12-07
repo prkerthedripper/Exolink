@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="t">
+  <title id="t">EX-01 hardware revision path</title>
+  <desc>Proposed hardware revision path from a development-board enclosure through a custom board to a target integrated design.</desc>
+  <defs>
+    <linearGradient id="rev" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#232A33"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="20" font-weight="700" letter-spacing="0.06em" fill="#E8ECEF">EX-01 · PROPOSED HARDWARE REVISION PATH</text>
+    <text x="48" y="84" font-size="12.5" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">REVISION A DEVELOPMENT RIG · REVISION B CUSTOM BOARD · REVISION C INTEGRATED TARGET</text>
+    <rect x="48" y="100" width="1104" height="1" fill="#232A33"/>
+  </g>
+
+  <g>
+    <!-- Rev A: 96 x 62, at 4px/mm -->
+    <g transform="translate(96,168)">
+      <rect width="248" height="384" rx="52" fill="url(#rev)" stroke="#4A5460" stroke-width="1.3" stroke-dasharray="7 5"/>
+      <rect x="14" y="14" width="220" height="356" rx="42" fill="none" stroke="#2A323C" stroke-width="1"/>
+      <rect x="40" y="52" width="168" height="150" rx="10" fill="#0F2A22" stroke="#3D6B57" stroke-width="1"/>
+      <text x="124" y="120" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="0.10em" fill="#5E8C79">DEV BOARD</text>
+      <text x="124" y="136" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9" fill="#3F6B58">USB · BOOT BUTTON</text>
+      <circle cx="124" cy="252" r="28" fill="none" stroke="#4C8DFF" stroke-width="3" opacity="0.7"/>
+      <circle cx="56" cy="330" r="6" fill="none" stroke="#5C6672" stroke-width="1.4"/>
+      <circle cx="192" cy="330" r="6" fill="none" stroke="#5C6672" stroke-width="1.4"/>
+      <text x="124" y="368" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.14em" fill="#3F4854">3D PRINT · PETG</text>
+    </g>
+    <text x="220" y="588" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#C6CDD4">REVISION A</text>
+    <text x="220" y="608" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#6F7A85">96 × 62 × 28 MM · DEV BOARD IN PRINT</text>
+
+    <!-- Rev B: 70 x 42 at 4px/mm -->
+    <g transform="translate(444,224)">
+      <rect width="168" height="328" rx="46" fill="url(#rev)" stroke="#5A6470" stroke-width="1.3"/>
+      <rect x="10" y="10" width="148" height="308" rx="38" fill="none" stroke="#2A323C" stroke-width="1"/>
+      <rect x="26" y="46" width="116" height="84" rx="8" fill="#0F2A22" stroke="#3D6B57" stroke-width="1"/>
+      <text x="84" y="86" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="0.08em" fill="#5E8C79">CUSTOM PCB</text>
+      <text x="84" y="102" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="8.5" fill="#3F6B58">4 LAYER</text>
+      <circle cx="84" cy="192" r="24" fill="none" stroke="#4C8DFF" stroke-width="3"/>
+      <circle cx="84" cy="192" r="18" fill="#161B22" stroke="#3A434E" stroke-width="0.9"/>
+      <circle cx="84" cy="268" r="3" fill="#06090C"/>
+      <rect x="66" y="316" width="36" height="8" rx="4" fill="#06090C" stroke="#39424D" stroke-width="0.8"/>
+    </g>
+    <text x="528" y="588" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#C6CDD4">REVISION B</text>
+    <text x="528" y="608" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#6F7A85">70 × 42 × 18 MM · MACHINED SHELL</text>
+
+    <!-- Rev C: 62 x 38 at 4px/mm -->
+    <g transform="translate(732,260)">
+      <rect width="152" height="248" rx="47" fill="url(#rev)" stroke="#6F7A85" stroke-width="1.4"/>
+      <rect x="9" y="9" width="134" height="230" rx="38" fill="none" stroke="#2A323C" stroke-width="1"/>
+      <circle cx="76" cy="96" r="30" fill="none" stroke="#4C8DFF" stroke-width="3.2"/>
+      <circle cx="76" cy="96" r="24" fill="#161B22" stroke="#3A434E" stroke-width="0.9"/>
+      <circle cx="76" cy="196" r="3" fill="#06090C"/>
+      <rect x="65" y="240" width="22" height="6" rx="3" fill="#06090C" stroke="#39424D" stroke-width="0.7"/>
+      <text x="76" y="150" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="7.5" font-weight="700" letter-spacing="0.20em" fill="#3F4854">EXOMIND</text>
+    </g>
+    <text x="808" y="588" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#4C8DFF">REVISION C</text>
+    <text x="808" y="608" text-anchor="middle" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#6F7A85">62 × 38 × 14 MM · INTEGRATED TARGET</text>
+  </g>
+
+  <g>
+    <path d="M96 168 L248 552" stroke="#232A33" stroke-width="0"/>
+    <line x1="96" y1="140" x2="884" y2="140" stroke="#232A33" stroke-width="1" stroke-dasharray="4 6"/>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="960" y="200" font-size="11" font-weight="700" letter-spacing="0.12em" fill="#4C8DFF">WHAT UPGRADES</text>
+    <text x="960" y="226" font-size="11" fill="#8C97A3">Board: module → custom 4-layer</text>
+    <text x="960" y="246" font-size="11" fill="#8C97A3">Shell: print → machined → molded</text>
+    <text x="960" y="266" font-size="11" fill="#8C97A3">Battery: pouch → shaped cell</text>
+    <text x="960" y="286" font-size="11" fill="#8C97A3">Security: secure boot → element</text>
+    <text x="960" y="314" font-size="11" font-weight="700" letter-spacing="0.12em" fill="#F5A524">WHAT STAYS FIXED</text>
+    <text x="960" y="340" font-size="11" fill="#8C97A3">One key, one ring, one mic</text>
+    <text x="960" y="360" font-size="11" fill="#8C97A3">No display, no camera</text>
+    <text x="960" y="380" font-size="11" fill="#8C97A3">No local inference</text>
+    <text x="960" y="408" font-size="10.5" fill="#6F7A85">Physical revisions are not</text>
+    <text x="960" y="424" font-size="10.5" fill="#6F7A85">scheduled work. They are the</text>
+    <text x="960" y="440" font-size="10.5" fill="#6F7A85">order in which the hardware</text>
+    <text x="960" y="456" font-size="10.5" fill="#6F7A85">would be developed if the</text>
+    <text x="960" y="472" font-size="10.5" fill="#6F7A85">software phases succeed.</text>
+  </g>
+
+  <text x="48" y="652" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.06em" fill="#5C6672">CONCEPT ILLUSTRATION · REVISIONS ARE PROPOSED, NOT SCHEDULED OR BUILT</text>
+</svg>

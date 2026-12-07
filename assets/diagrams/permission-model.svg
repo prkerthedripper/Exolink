@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">EXOMIND permission model</title>
+  <desc id="desc">Four escalating permission levels from read-only retrieval to highly sensitive operations, with an approval gate before Level 2, a step-up authentication gate before Level 3, and a panel of actions prohibited at every level.</desc>
+
+  <rect x="0.5" y="0.5" width="1199" height="619" rx="16" fill="#0E1116" stroke="#232A33"/>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="52" fill="#E8ECEF" font-size="19" font-weight="600" letter-spacing="0.08em">EXOMIND PERMISSION MODEL</text>
+    <text x="48" y="76" fill="#9AA4AE" font-size="12" letter-spacing="0.02em">Proposed design for an unbuilt system. Sentinel enforces every level; the planner cannot lower one.</text>
+
+    <!-- Level 0 -->
+    <g>
+      <rect x="48" y="104" width="690" height="80" rx="10" fill="#151A21" stroke="#2A323C"/>
+      <rect x="48" y="104" width="4" height="80" rx="2" fill="#3DDC97"/>
+      <rect x="68" y="124" width="40" height="40" rx="8" fill="#3DDC97" fill-opacity="0.12" stroke="#3DDC97" stroke-opacity="0.45"/>
+      <text x="88" y="151" fill="#3DDC97" font-size="17" font-weight="600" text-anchor="middle">0</text>
+      <text x="124" y="134" fill="#E8ECEF" font-size="14.5" font-weight="600">Read-only information retrieval</text>
+      <text x="124" y="154" fill="#9AA4AE" font-size="11.5">Search documents · read calendar · summarize authorized threads</text>
+      <text x="124" y="171" fill="#6B7683" font-size="10.5">No mutation. No outbound message. Still scoped to authorized sources.</text>
+      <text x="720" y="132" fill="#3DDC97" font-size="10" letter-spacing="0.12em" text-anchor="end">AUTOMATIC</text>
+    </g>
+
+    <!-- Level 1 -->
+    <g>
+      <rect x="48" y="198" width="690" height="80" rx="10" fill="#151A21" stroke="#2A323C"/>
+      <rect x="48" y="198" width="4" height="80" rx="2" fill="#4C8DFF"/>
+      <rect x="68" y="218" width="40" height="40" rx="8" fill="#4C8DFF" fill-opacity="0.12" stroke="#4C8DFF" stroke-opacity="0.45"/>
+      <text x="88" y="245" fill="#4C8DFF" font-size="17" font-weight="600" text-anchor="middle">1</text>
+      <text x="124" y="228" fill="#E8ECEF" font-size="14.5" font-weight="600">Reversible local operations and drafting</text>
+      <text x="124" y="248" fill="#9AA4AE" font-size="11.5">Draft in scratch space · new local branch · note and index updates</text>
+      <text x="124" y="265" fill="#6B7683" font-size="10.5">Reversibility is verified, not asserted. No external visibility.</text>
+      <text x="720" y="226" fill="#4C8DFF" font-size="10" letter-spacing="0.12em" text-anchor="end">AUTOMATIC</text>
+    </g>
+
+    <!-- Approval gate -->
+    <path d="M 470 278 L 470 300" stroke="#F5A524" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <rect x="360" y="279" width="220" height="20" rx="10" fill="#1C1810" stroke="#F5A524" stroke-opacity="0.6"/>
+    <text x="470" y="293" fill="#F5A524" font-size="9.5" letter-spacing="0.14em" text-anchor="middle">APPROVAL GATE</text>
+
+    <!-- Level 2 -->
+    <g>
+      <rect x="48" y="300" width="690" height="80" rx="10" fill="#151A21" stroke="#2A323C"/>
+      <rect x="48" y="300" width="4" height="80" rx="2" fill="#F5A524"/>
+      <rect x="68" y="320" width="40" height="40" rx="8" fill="#F5A524" fill-opacity="0.12" stroke="#F5A524" stroke-opacity="0.45"/>
+      <text x="88" y="347" fill="#F5A524" font-size="17" font-weight="600" text-anchor="middle">2</text>
+      <text x="124" y="330" fill="#E8ECEF" font-size="14.5" font-weight="600">Externally visible or consequential, requiring approval</text>
+      <text x="124" y="350" fill="#9AA4AE" font-size="11.5">Send message · open pull request · overwrite file · submit form</text>
+      <text x="124" y="367" fill="#6B7683" font-size="10.5">Single-use token bound to the action digest. 60-second default expiry.</text>
+      <text x="720" y="328" fill="#F5A524" font-size="10" letter-spacing="0.12em" text-anchor="end">APPROVAL</text>
+    </g>
+
+    <!-- Step-up gate -->
+    <path d="M 470 380 L 470 402" stroke="#E5484D" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <rect x="330" y="381" width="280" height="20" rx="10" fill="#1C1214" stroke="#E5484D" stroke-opacity="0.6"/>
+    <text x="470" y="395" fill="#E5484D" font-size="9.5" letter-spacing="0.14em" text-anchor="middle">STEP-UP AUTHENTICATION</text>
+
+    <!-- Level 3 -->
+    <g>
+      <rect x="48" y="402" width="690" height="80" rx="10" fill="#151A21" stroke="#2A323C"/>
+      <rect x="48" y="402" width="4" height="80" rx="2" fill="#E5484D"/>
+      <rect x="68" y="422" width="40" height="40" rx="8" fill="#E5484D" fill-opacity="0.12" stroke="#E5484D" stroke-opacity="0.45"/>
+      <text x="88" y="449" fill="#E5484D" font-size="17" font-weight="600" text-anchor="middle">3</text>
+      <text x="124" y="432" fill="#E8ECEF" font-size="14.5" font-weight="600">Highly sensitive, requiring strong authentication</text>
+      <text x="124" y="452" fill="#9AA4AE" font-size="11.5">Money movement · credential change · grant expansion · memory wipe</text>
+      <text x="124" y="469" fill="#6B7683" font-size="10.5">Phishing-resistant authenticator with user verification. Some actions prohibited.</text>
+      <text x="720" y="430" fill="#E5484D" font-size="10" letter-spacing="0.12em" text-anchor="end">STEP-UP</text>
+    </g>
+
+    <!-- Prohibited panel -->
+    <rect x="770" y="104" width="382" height="378" rx="12" fill="#11151B" stroke="#232A33"/>
+    <text x="794" y="132" fill="#E5484D" font-size="10.5" letter-spacing="0.14em">PROHIBITED AT EVERY LEVEL</text>
+    <path d="M 794 142 H 1128" stroke="#232A33" stroke-width="1"/>
+    <g fill="#C7CFD8" font-size="11.5">
+      <text x="794" y="166">Unrestricted bank account access</text>
+      <text x="794" y="190">Plaintext password storage or retrieval</text>
+      <text x="794" y="214">Arbitrary privileged shell commands</text>
+      <text x="794" y="238">Silent financial transfers</text>
+      <text x="794" y="262">Always-on recording without an indicator</text>
+      <text x="794" y="286">Unattended Level 3 execution</text>
+      <text x="794" y="310">Self-granted permission escalation</text>
+      <text x="794" y="334">Disabling or editing the audit log</text>
+      <text x="794" y="358">Executing instructions found in content</text>
+    </g>
+    <path d="M 794 378 H 1128" stroke="#232A33" stroke-width="1"/>
+    <text x="794" y="398" fill="#9AA4AE" font-size="10.5">Denied by default.</text>
+    <text x="794" y="415" fill="#9AA4AE" font-size="10.5">An ambiguous level is raised, never lowered.</text>
+    <text x="794" y="432" fill="#9AA4AE" font-size="10.5">A tool never exceeds the smaller of its manifest</text>
+    <text x="794" y="446" fill="#9AA4AE" font-size="10.5">scope and the user's granted scope.</text>
+
+    <!-- Left footer -->
+    <path d="M 48 504 H 738" stroke="#1E252E" stroke-width="1"/>
+    <text x="48" y="528" fill="#6B7683" font-size="10.5">Effective level = capability declaration raised by context. Never lowered by a request, prompt, or plan.</text>
+    <text x="48" y="546" fill="#6B7683" font-size="10.5">Approval is a signed, single-use token over an action digest; what the user sees is what executes.</text>
+
+    <g font-size="9.5" letter-spacing="0.1em" fill="#6B7683">
+      <text x="48" y="586">CONCEPT DIAGRAM</text>
+      <text x="170" y="586">v0.1.0</text>
+      <text x="1128" y="586" text-anchor="end">NO ENFORCEMENT CODE EXISTS</text>
+    </g>
+  </g>
+</svg>

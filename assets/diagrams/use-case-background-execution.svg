@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Proposed background execution workflow: request, dispatch to executor, user disconnects, workers continue, verify, notify">
+  <defs>
+    <marker id="eh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4C8DFF"/>
+    </marker>
+    <marker id="ehm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F5A524"/>
+    </marker>
+    <marker id="ehg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3DDC97"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="40" y="46" fill="#E8ECEF" font-size="18" letter-spacing="0.04em" font-weight="600">BACKGROUND EXECUTION — WORK THAT OUTLIVES THE CONVERSATION</text>
+    <text x="40" y="72" fill="#9AA4AE" font-size="12.5" letter-spacing="0.02em">Objective: "Survey these twelve papers and write me a comparison table. I am going into a meeting."</text>
+
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="20" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="90" y="185" fill="#E8ECEF">Request</text>
+      <text x="90" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">push to talk</text>
+
+      <rect x="190" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#F5A524"/>
+      <text x="260" y="185" fill="#F5A524">Scope approval</text>
+      <text x="260" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">cost + duration</text>
+
+      <rect x="360" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#7C8CFF"/>
+      <text x="430" y="185" fill="#E8ECEF">Dispatch</text>
+      <text x="430" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">Executor</text>
+
+      <rect x="530" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#2A323C" stroke-dasharray="5 4"/>
+      <text x="600" y="185" fill="#E8ECEF">User leaves</text>
+      <text x="600" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">device idle</text>
+
+      <rect x="700" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#4C8DFF"/>
+      <text x="770" y="185" fill="#E8ECEF">Workers run</text>
+      <text x="770" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">checkpointed</text>
+
+      <rect x="870" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#3DDC97"/>
+      <text x="940" y="185" fill="#E8ECEF">Verify</text>
+      <text x="940" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">inspect output</text>
+
+      <rect x="1040" y="140" width="140" height="110" rx="12" fill="#151A21" stroke="#2A323C"/>
+      <text x="1110" y="185" fill="#E8ECEF">Notify</text>
+      <text x="1110" y="205" fill="#9AA4AE" font-size="10.5" font-weight="400">phone + memory</text>
+    </g>
+
+    <g stroke="#4C8DFF" stroke-width="1.5">
+      <line x1="162" y1="195" x2="186" y2="195" marker-end="url(#eh)"/>
+      <line x1="332" y1="195" x2="356" y2="195" marker-end="url(#eh)"/>
+      <line x1="672" y1="195" x2="696" y2="195" marker-end="url(#eh)"/>
+      <line x1="842" y1="195" x2="866" y2="195" marker-end="url(#eh)"/>
+      <line x1="1012" y1="195" x2="1036" y2="195" marker-end="url(#eh)"/>
+    </g>
+    <line x1="502" y1="195" x2="526" y2="195" stroke="#F5A524" stroke-width="1.5" marker-end="url(#ehm)"/>
+    <path d="M600 254 L600 300 L770 300 L770 254" fill="none" stroke="#5A6570" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="685" y="322" fill="#9AA4AE" font-size="10" text-anchor="middle">connection closed, task persists</text>
+
+    <g fill="#9AA4AE" font-size="10" text-anchor="middle">
+      <text x="174" y="185">audio</text>
+      <text x="344" y="185">budget</text>
+      <text x="514" y="185">task graph</text>
+      <text x="854" y="185">artifact</text>
+      <text x="1024" y="185">result</text>
+    </g>
+
+    <g font-size="10.5" fill="#9AA4AE">
+      <text x="40" y="292">The approval at step two covers scope, spending ceiling, and maximum run time. A task that exceeds its ceiling stops and asks, rather than continuing to spend money unattended.</text>
+      <text x="40" y="312">Cancellation is available from the phone at any point; workers check for it between steps and release their sandbox.</text>
+    </g>
+
+    <line x1="40" y1="352" x2="1160" y2="352" stroke="#232A33" stroke-width="1"/>
+    <text x="40" y="380" fill="#6B7684" font-size="10.5">Proposed flow. No component exists; no behavior has been implemented, measured, or tested.</text>
+  </g>
+</svg>

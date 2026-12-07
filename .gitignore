@@ -1,0 +1,87 @@
+# EXOMIND — repository ignore rules
+# The repository currently contains documentation and original vector assets only.
+# These rules anticipate the implementation phases described in ROADMAP.md.
+
+# --- Secrets and local configuration -------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+.dev.vars
+wrangler.local.jsonc
+
+# --- Operating system ----------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# --- Editors -------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Python --------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / web ----------------------------------------------------------
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Firmware and embedded ----------------------------------------------
+firmware/build/
+*.elf
+*.bin
+*.map
+*.hex
+sdkconfig.old
+managed_components/
+
+# --- Hardware CAD --------------------------------------------------------
+*.step.part
+*.bak
+hardware/fab/
+hardware/gerbers/
+
+# --- Mobile --------------------------------------------------------------
+mobile/Pods/
+mobile/.gradle/
+mobile/build/
+*.ipa
+*.apk
+*.aab
+
+# --- Local data and artefacts -------------------------------------------
+data/
+tmp/
+*.sqlite
+*.sqlite3
+*.log

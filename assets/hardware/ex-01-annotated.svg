@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="t">
+  <title id="t">EX-01 annotated hardware diagram</title>
+  <desc>Annotated hardware diagram mapping every proposed EX-01 interface to its function and its logical subsystem.</desc>
+  <defs>
+    <linearGradient id="abody" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#232A33"/>
+      <stop offset="0.5" stop-color="#141A21"/>
+      <stop offset="1" stop-color="#090C10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="16" fill="#0E1116" stroke="#232A33"/>
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <text x="48" y="58" font-size="20" font-weight="700" letter-spacing="0.06em" fill="#E8ECEF">EX-01 · ANNOTATED HARDWARE DIAGRAM</text>
+    <text x="48" y="84" font-size="12.5" font-weight="500" letter-spacing="0.10em" fill="#9AA4AE">EVERY PHYSICAL INTERFACE, ITS FUNCTION, AND THE SUBSYSTEM THAT OWNS IT</text>
+    <rect x="48" y="100" width="1104" height="1" fill="#232A33"/>
+  </g>
+
+  <g transform="translate(492,132) scale(1.1)">
+    <rect x="0" y="0" width="152" height="248" rx="47" fill="url(#abody)" stroke="#4A5460" stroke-width="1"/>
+    <circle cx="76" cy="96" r="30" fill="none" stroke="#4C8DFF" stroke-width="2.4"/>
+    <circle cx="76" cy="96" r="24" fill="#161B22" stroke="#3A434E" stroke-width="0.9"/>
+    <circle cx="76" cy="176" r="3.4" fill="#06090C" stroke="#333C47" stroke-width="0.7"/>
+    <rect x="65" y="240" width="22" height="6" rx="3" fill="#06090C" stroke="#39424D" stroke-width="0.7"/>
+    <rect x="150" y="96" width="8" height="18" rx="4" fill="#2A323C" stroke="#5C6672" stroke-width="0.8"/>
+    <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="7.5" font-weight="700" fill="#0B0D10">
+      <circle cx="76" cy="60" r="6.4" fill="#4C8DFF"/><text x="73.4" y="62.6">1</text>
+      <circle cx="122" cy="96" r="6.4" fill="#4C8DFF"/><text x="119.4" y="98.6">2</text>
+      <circle cx="76" cy="176" r="6.4" fill="#4C8DFF"/><text x="73.4" y="178.6">3</text>
+      <circle cx="76" cy="222" r="6.4" fill="#4C8DFF"/><text x="73.4" y="224.6">4</text>
+      <circle cx="160" cy="105" r="6.4" fill="#F5A524"/><text x="157.4" y="107.6">5</text>
+      <circle cx="76" cy="36" r="6.4" fill="#3DDC97"/><text x="73.4" y="38.6">6</text>
+    </g>
+  </g>
+
+  <g stroke="#3A434E" stroke-width="1" fill="none">
+    <path d="M470 198 H360"/>
+    <path d="M626 238 H760"/>
+    <path d="M470 326 H360"/>
+    <path d="M470 377 H360"/>
+    <path d="M668 248 H760"/>
+    <path d="M470 171 H360"/>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <g font-size="11.5" font-weight="700" fill="#4C8DFF">
+      <text x="352" y="158" text-anchor="end">1</text>
+      <text x="352" y="294" text-anchor="end">3</text>
+      <text x="352" y="345" text-anchor="end">4</text>
+      <text x="352" y="139" text-anchor="end">6</text>
+      <text x="768" y="218">2</text>
+      <text x="768" y="228">5</text>
+    </g>
+    <g font-size="12" fill="#C6CDD4">
+      <text x="330" y="158" text-anchor="end">Push-to-talk key</text>
+      <text x="330" y="294" text-anchor="end">Digital MEMS microphone</text>
+      <text x="330" y="345" text-anchor="end">USB-C receptacle</text>
+      <text x="330" y="139" text-anchor="end">RGB status indicator</text>
+      <text x="786" y="212">Haptic actuator</text>
+      <text x="786" y="244">Privacy switch</text>
+    </g>
+    <g font-size="10.5" fill="#6F7A85">
+      <text x="330" y="176" text-anchor="end">GPIO interrupt, hold-to-capture</text>
+      <text x="330" y="312" text-anchor="end">I2S, 16 kHz, single channel</text>
+      <text x="330" y="363" text-anchor="end">5 V in, 500 mA target, no host data</text>
+      <text x="330" y="157" text-anchor="end">16 segments, dimmable to 1 %</text>
+      <text x="786" y="230">LRA, 4 ms attack</text>
+      <text x="786" y="262">series FET on mic bias</text>
+    </g>
+    <g font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#3F4854">
+      <text x="330" y="192" text-anchor="end">POCKET INTERFACE</text>
+      <text x="330" y="328" text-anchor="end">POCKET INTERFACE</text>
+      <text x="330" y="379" text-anchor="end">POCKET INTERFACE · POWER</text>
+      <text x="330" y="171" text-anchor="end">POCKET INTERFACE · SENTINEL</text>
+      <text x="786" y="278">SENTINEL · HARDWARE INTERLOCK</text>
+    </g>
+  </g>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="48" y="452" width="520" height="196" rx="10" fill="#12161C" stroke="#232A33"/>
+    <text x="72" y="482" font-size="11" font-weight="700" letter-spacing="0.12em" fill="#4C8DFF">RADIO AND POWER</text>
+    <text x="72" y="510" font-size="11.5" fill="#8C97A3">The device holds no long-term secrets beyond its own</text>
+    <text x="72" y="528" font-size="11.5" fill="#8C97A3">pairing key. Session tokens live in the Mobile Bridge.</text>
+    <text x="72" y="556" font-size="11.5" fill="#C6CDD4">Bluetooth Low Energy 5 · bonded pair, one phone</text>
+    <text x="72" y="576" font-size="11.5" fill="#C6CDD4">Wi-Fi 2.4 GHz · only when the phone is absent</text>
+    <text x="72" y="596" font-size="11.5" fill="#C6CDD4">Standby target: under 8 mA, wake under 60 ms</text>
+    <text x="72" y="624" font-size="10.5" fill="#6F7A85">All figures are design targets. No board has been built or measured.</text>
+
+    <rect x="588" y="452" width="564" height="196" rx="10" fill="#12161C" stroke="#232A33"/>
+    <text x="612" y="482" font-size="11" font-weight="700" letter-spacing="0.12em" fill="#F5A524">WHAT THE DEVICE DELIBERATELY CANNOT DO</text>
+    <text x="612" y="510" font-size="11.5" fill="#8C97A3">No speaker, so no always-on acoustic channel.</text>
+    <text x="612" y="530" font-size="11.5" fill="#8C97A3">No local language model, so no silent reasoning.</text>
+    <text x="612" y="550" font-size="11.5" fill="#8C97A3">No camera, no display, no removable storage.</text>
+    <text x="612" y="570" font-size="11.5" fill="#8C97A3">No host-mode USB, so it cannot act as a keyboard.</text>
+    <text x="612" y="590" font-size="11.5" fill="#8C97A3">No always-on microphone; capture is bounded by the key.</text>
+    <text x="612" y="618" font-size="10.5" fill="#6F7A85">These omissions are design constraints, not gaps in the concept.</text>
+  </g>
+  <text x="48" y="690" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="500" letter-spacing="0.06em" fill="#5C6672">CONCEPT ILLUSTRATION · INTERFACE ASSIGNMENTS ARE PROPOSED</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-labelledby="exomindLogoTitle">
+  <title id="exomindLogoTitle">EXOMIND logo</title>
+  <desc>EXOMIND symbol with the wordmark EXOMIND and the tagline Intelligence beyond the human mind.</desc>
+  <rect width="960" height="240" fill="#0B0D10"/>
+
+  <g transform="translate(64,48) scale(0.5625)" fill="none" stroke="#E8ECEF" stroke-width="16" stroke-linecap="round">
+    <path d="M101.32 54.70 A78 78 0 0 1 154.68 54.70"/>
+    <path d="M204.81 141.55 A78 78 0 0 1 178.14 187.75"/>
+    <path d="M154.68 201.30 A78 78 0 0 1 101.32 201.30"/>
+    <path d="M77.86 187.75 A78 78 0 0 1 51.19 141.55"/>
+    <path d="M51.19 114.45 A78 78 0 0 1 77.86 68.25"/>
+  </g>
+  <g transform="translate(64,48) scale(0.5625)" fill="none" stroke="#4C8DFF" stroke-width="16" stroke-linecap="round">
+    <path d="M178.14 68.25 A92 92 0 0 1 205.42 118.71"/>
+  </g>
+  <circle cx="136" cy="120" r="5.06" fill="#E8ECEF"/>
+
+  <g font-family="'Inter','Helvetica Neue',Arial,sans-serif" fill="#E8ECEF">
+    <text x="232" y="116" font-size="66" font-weight="700" letter-spacing="12">EXOMIND</text>
+    <line x1="234" y1="140" x2="880" y2="140" stroke="#232A33" stroke-width="1"/>
+    <text x="234" y="172" font-size="17" font-weight="500" letter-spacing="5.4" fill="#9AA4AE">INTELLIGENCE BEYOND THE HUMAN MIND</text>
+    <text x="234" y="202" font-size="12" font-weight="500" letter-spacing="3" fill="#4C8DFF">NON-INVASIVE PORTABLE PERSONAL INTELLIGENCE SYSTEM</text>
+  </g>
+</svg>
